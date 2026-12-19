@@ -144,7 +144,7 @@ date). Current state: 0 errors. There are 8 warnings, all `date missing`.
 ## Privacy
 
 - EXIF and GPS data are removed when images are imported.
-- The extractor redacts digit runs of 9 or more digits from OCR text (`app/redact.py`).
+- The extractor will redact digit runs of 9 or more digits from OCR text (planned for stage 3, `app/redact.py`).
 
 ## Known limitations
 
