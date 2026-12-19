@@ -1,0 +1,23 @@
+{
+  "store": "dm",
+  "date": "2024-08-09",
+  "items": [
+    {
+      "name": "dmBio Grüner Tee Chun Mee",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 265,
+      "category": "Getränke"
+    },
+    {
+      "name": "Pukka Matcha Green 20x1,5g=30g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 395,
+      "category": "Getränke"
+    }
+  ],
+  "total_cents": 660
+}

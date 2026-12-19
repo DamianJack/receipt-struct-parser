@@ -1,0 +1,71 @@
+{
+  "store": "Edeka",
+  "date": "2018-03-17",
+  "items": [
+    {
+      "name": "TRAGETASCHEN",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 10,
+      "category": "Haushalt"
+    },
+    {
+      "name": "BIO E. ESL MILCH",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 99,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "TEEK. GRUENTEE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 229,
+      "category": "Getränke"
+    },
+    {
+      "name": "E. GITTERCHIPS",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 99,
+      "category": "Snacks & Süßes"
+    },
+    {
+      "name": "BR. THE BRALE 0,355L",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 299,
+      "category": "Getränke"
+    },
+    {
+      "name": "PFAND",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 25,
+      "category": null
+    },
+    {
+      "name": "BRAUF. YAKEROS 0,355",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 249,
+      "category": "Getränke"
+    },
+    {
+      "name": "PFAND",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 25,
+      "category": null
+    }
+  ],
+  "total_cents": 1035
+}

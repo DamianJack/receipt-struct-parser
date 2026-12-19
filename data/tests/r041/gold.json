@@ -1,0 +1,55 @@
+{
+  "store": "REWE",
+  "date": "2021-09-09",
+  "items": [
+    {
+      "name": "BAERL KAESE SCH",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 189,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "HONIG-SENF-DRES.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 179,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "ZITRONE BIO",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 259,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "SALAT ROMA HERZ",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 99,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "SALATGURKE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 65,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "BACKPULVER",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 17,
+      "category": "Vorrat & Konserven"
+    }
+  ],
+  "total_cents": 808
+}

@@ -1,0 +1,135 @@
+{
+  "store": "HIT",
+  "date": "2022-05-07",
+  "items": [
+    {
+      "name": "Romatomaten",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 219,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Zucchini grün",
+      "kind": "product",
+      "quantity": 0.384,
+      "unit_price_cents": 249,
+      "amount_cents": 96,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Gurken Stück",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 89,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Paprika Grün",
+      "kind": "product",
+      "quantity": 0.264,
+      "unit_price_cents": 599,
+      "amount_cents": 158,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Lauchzw./Schl. B",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 89,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Pain Boulot",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 259,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Garnele",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 299,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Alnatura Gouda g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 159,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "BB Joghurt mild",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 99,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Lauchzw./Schl. B",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 89,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Garnele",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 299,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Alnatura Gouda g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 159,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Pfannenfrikadelle",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 329,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Champ. creme",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 249,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Champig. Weiss",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 169,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Knoblauch rosa",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 179,
+      "category": "Obst & Gemüse"
+    }
+  ],
+  "total_cents": 2940
+}

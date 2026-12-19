@@ -1,0 +1,39 @@
+{
+  "store": "Penny",
+  "date": "2022-09-14",
+  "items": [
+    {
+      "name": "Knacker 300 g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 299,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "LINDENHOF KRAEUT",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 99,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "BERGADER ALMZEIT",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 149,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Roggenvollkorn",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 99,
+      "category": "Brot & Backwaren"
+    }
+  ],
+  "total_cents": 646
+}

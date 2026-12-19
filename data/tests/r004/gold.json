@@ -1,0 +1,23 @@
+{
+  "store": "dm",
+  "date": "2022-06-24",
+  "items": [
+    {
+      "name": "dmBio Grüner Tee Chun Mee",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 265,
+      "category": "Getränke"
+    },
+    {
+      "name": "Bio Cupper Süßholztee",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 295,
+      "category": "Getränke"
+    }
+  ],
+  "total_cents": 560
+}

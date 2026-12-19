@@ -1,0 +1,119 @@
+{
+  "store": "HIT",
+  "date": "2020-06-27",
+  "items": [
+    {
+      "name": "Rispentomaten",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 249,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Bio Olivenöl",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 899,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Pik. Bohnensalat",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 119,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Krautsalat",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 179,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Gurken Stück",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 59,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Gourm Garnelen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 399,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Chorizorolle Manc",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 300,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Lauchzw./Schl. B",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 79,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Klebefilm",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 259,
+      "category": "Haushalt"
+    },
+    {
+      "name": "Paprika Gelb",
+      "kind": "product",
+      "quantity": 0.226,
+      "unit_price_cents": 499,
+      "amount_cents": 113,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Paprika Grün",
+      "kind": "product",
+      "quantity": 0.482,
+      "unit_price_cents": 499,
+      "amount_cents": 241,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Nackensteak Zwie",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 529,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Holzfäller Prove",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 529,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "REWE Tierwohl Mo",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 99,
+      "category": "Milchprodukte"
+    }
+  ],
+  "total_cents": 4053
+}

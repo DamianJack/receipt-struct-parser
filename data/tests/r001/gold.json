@@ -1,0 +1,23 @@
+{
+  "store": "dm",
+  "date": "2021-10-01",
+  "items": [
+    {
+      "name": "dmBio Grüner Tee Chun Mee",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 245,
+      "category": "Getränke"
+    },
+    {
+      "name": "Bio Cupper Good Morn",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 295,
+      "category": "Getränke"
+    }
+  ],
+  "total_cents": 540
+}

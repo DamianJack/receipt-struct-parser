@@ -1,0 +1,95 @@
+{
+  "store": "HIT",
+  "date": "2021-09-07",
+  "items": [
+    {
+      "name": "Leinsamen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 169,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Marinierte Anchi",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 449,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Bärlauchmault",
+      "kind": "product",
+      "quantity": 0.384,
+      "unit_price_cents": 1449,
+      "amount_cents": 556,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Paprika Grün",
+      "kind": "product",
+      "quantity": 0.182,
+      "unit_price_cents": 399,
+      "amount_cents": 73,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Gurkenbrot mit S",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 299,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Stuttgarter Maul",
+      "kind": "product",
+      "quantity": 0.254,
+      "unit_price_cents": 1290,
+      "amount_cents": 328,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Kalbfleischmault",
+      "kind": "product",
+      "quantity": 0.312,
+      "unit_price_cents": 1299,
+      "amount_cents": 405,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Sonnenk.-Batzen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 189,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Bio Bananen",
+      "kind": "product",
+      "quantity": 0.914,
+      "unit_price_cents": 199,
+      "amount_cents": 182,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Eat Happy Sushi",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 595,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Himbeeren",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 299,
+      "category": "Obst & Gemüse"
+    }
+  ],
+  "total_cents": 3544
+}

@@ -1,0 +1,167 @@
+{
+  "store": "HIT",
+  "date": "2020-07-11",
+  "items": [
+    {
+      "name": "Gurken Stück",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 77,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Bio Paprika Mix",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 329,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Ingwer per KG",
+      "kind": "product",
+      "quantity": 0.108,
+      "unit_price_cents": 770,
+      "amount_cents": 83,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Rispentomaten",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 165,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Mini Brebiou",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 399,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Micro Bouchées",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 499,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Heidelbeeren",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 685,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Chorizorolle Manc",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 294,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "DeliGenCopFrisch",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 294,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Champig. Creme",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 175,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "SöbBioABCJoghurt",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 116,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "HummusMangoCurry",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 245,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Kartoffelbrot",
+      "kind": "product",
+      "quantity": 0.348,
+      "unit_price_cents": 259,
+      "amount_cents": 90,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Bio Zitronen PK",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 244,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Green Matcha Tee",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 389,
+      "category": "Getränke"
+    },
+    {
+      "name": "NaduriaChiaSamen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 489,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Nad. Goji Beeren",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 489,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Leinsamen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 165,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Rewe Shot Apf.Zi",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 145,
+      "category": "Getränke"
+    },
+    {
+      "name": "Ingw Shot Apf.Zi",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 193,
+      "category": "Getränke"
+    }
+  ],
+  "total_cents": 5565
+}

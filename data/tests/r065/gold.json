@@ -1,0 +1,119 @@
+{
+  "store": "HIT",
+  "date": "2020-07-27",
+  "items": [
+    {
+      "name": "Aprikosen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 224,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Radieschen BD",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 67,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Eat Happy Sushi",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 437,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Rispentomaten",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 224,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Green Matcha Tee",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 389,
+      "category": "Getränke"
+    },
+    {
+      "name": "Frischfisch \"Meer-Bar\"",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 2195,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Bücher, Zeitschr",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 890,
+      "category": "Sonstiges"
+    },
+    {
+      "name": "Ziegentraum",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 399,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Cahills Cheddar",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 339,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Emmentaler",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 349,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Roulé Kräuter",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 319,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Eat Happy Sushi",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 683,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Sonnenk.-Batzen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 145,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Gurken Stück",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 87,
+      "category": "Obst & Gemüse"
+    }
+  ],
+  "total_cents": 6747
+}

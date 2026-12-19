@@ -1,0 +1,55 @@
+{
+  "store": "REWE",
+  "date": "2021-07-20",
+  "items": [
+    {
+      "name": "AN/ERD/APF 250ML",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 169,
+      "category": "Getränke"
+    },
+    {
+      "name": "SALAT BBQ MIX",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 399,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "HONIG-SENF DR",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 79,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "SALATGURKE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 59,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "PFL. ZWIEBELSCHM",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 149,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "BULMERS ORIGINAL",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 249,
+      "category": "Getränke"
+    }
+  ],
+  "total_cents": 1104
+}

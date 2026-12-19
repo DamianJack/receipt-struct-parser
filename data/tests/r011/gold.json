@@ -1,0 +1,31 @@
+{
+  "store": "dm",
+  "date": "2023-07-28",
+  "items": [
+    {
+      "name": "dmBio Grüner Tee Jasmin 20Btl.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 165,
+      "category": "Getränke"
+    },
+    {
+      "name": "Bad Heilbr. Mate Pur Tee 27g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 195,
+      "category": "Getränke"
+    },
+    {
+      "name": "Oral-B Zahncreme Extra Frisch",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 395,
+      "category": "Haushalt"
+    }
+  ],
+  "total_cents": 755
+}

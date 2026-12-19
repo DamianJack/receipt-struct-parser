@@ -1,0 +1,47 @@
+{
+  "store": "REWE",
+  "date": "2021-07-23",
+  "items": [
+    {
+      "name": "PAPRIKA ROT",
+      "kind": "product",
+      "quantity": 0.222,
+      "unit_price_cents": 499,
+      "amount_cents": 111,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "ANNO 1688",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "BUTTERTOAST",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 99,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "ZWIEBEL LAUCH",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 59,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "ZUCKERMAIS",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 229,
+      "category": "Obst & Gemüse"
+    }
+  ],
+  "total_cents": 697
+}

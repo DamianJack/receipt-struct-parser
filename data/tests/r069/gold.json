@@ -1,0 +1,55 @@
+{
+  "store": "Netto",
+  "date": "2020-07-06",
+  "items": [
+    {
+      "name": "Nuss. Duo-Schok. Creme 750g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 195,
+      "category": "Snacks & Süßes"
+    },
+    {
+      "name": "SB Sandwich Sala. 100g QS",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 116,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Backf. Mandeln gesti. 100g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 97,
+      "category": "Snacks & Süßes"
+    },
+    {
+      "name": "GT Buttersandwich 750g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 185,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Viboo Shots sort. 100ml",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 86,
+      "category": "Getränke"
+    },
+    {
+      "name": "Kiwi Gold ST",
+      "kind": "product",
+      "quantity": 4,
+      "unit_price_cents": 57,
+      "amount_cents": 228,
+      "category": "Obst & Gemüse"
+    }
+  ],
+  "total_cents": 907
+}

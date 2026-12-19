@@ -1,0 +1,127 @@
+{
+  "store": "HIT",
+  "date": "2021-08-06",
+  "items": [
+    {
+      "name": "Dr. Oetker Feine",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 459,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "BM Kaffeetraum 8%",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 149,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Bärenmarke Leich",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 139,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Grillido MixPack",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 399,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Chorizo hot",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 529,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "DeliGenOlivenBas",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 250,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Chorizorolle Manc",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 300,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Meister-Metzgerei",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 779,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Beeren Mix",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 249,
+      "category": "Getränke"
+    },
+    {
+      "name": "Kräuterhexe Käse",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 349,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Meister-Metzgerei",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 1335,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Meister-Metzgerei",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 706,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Florette 45%",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 329,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Meister-Metzgerei",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 867,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Meister-Metzgerei",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 2707,
+      "category": "Fleisch & Fisch"
+    }
+  ],
+  "total_cents": 9546
+}

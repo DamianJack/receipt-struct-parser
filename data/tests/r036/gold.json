@@ -1,0 +1,71 @@
+{
+  "store": "REWE",
+  "date": "2021-05-25",
+  "items": [
+    {
+      "name": "GOLDLOCKE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 469,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "BAERL KAESE SCH",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 189,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "ZWIEBELBROT",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 129,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "DG OLIVEN CHILI",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 250,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "SALAT GALLO",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "SKYR HEIDEL/HOL",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 79,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "SKYR HIMBEERE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 79,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "MARS",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 189,
+      "category": "Snacks & Süßes"
+    }
+  ],
+  "total_cents": 1583
+}

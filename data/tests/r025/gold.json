@@ -1,0 +1,47 @@
+{
+  "store": "REWE",
+  "date": "2022-06-08",
+  "items": [
+    {
+      "name": "BUTTERTOAST",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 139,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "SALATGURKE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 69,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "JOGHURT GRIE. ART",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 179,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "APFEL-APRIK-MARK",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 115,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "RED BERRIES",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 259,
+      "category": "Getränke"
+    }
+  ],
+  "total_cents": 761
+}

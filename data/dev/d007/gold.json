@@ -1,0 +1,31 @@
+{
+  "store": "dm",
+  "date": "2022-01-13",
+  "items": [
+    {
+      "name": "Bio Cupper Früchtetee Erdb/Van",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 295,
+      "category": "Getränke"
+    },
+    {
+      "name": "dmBio Grüner Tee Chun Mee",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 245,
+      "category": "Getränke"
+    },
+    {
+      "name": "Bio Cupper Zitronentee 20x2,5g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 295,
+      "category": "Getränke"
+    }
+  ],
+  "total_cents": 835
+}

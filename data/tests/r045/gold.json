@@ -1,0 +1,71 @@
+{
+  "store": "Aldi",
+  "date": "2020-09-26",
+  "items": [
+    {
+      "name": "GUT BIO JOGHURT MILD",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 82,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "TZATZIKI",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 115,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "FRIKADELLEN - QS",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 222,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "KÜRBISKERN-KARTOFFELBROT",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 144,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "CREMIGER WEICHKÄSE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 96,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "SALATGURKEN",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 57,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "SCHWEIZER KÄSESPEZ.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 270,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "PAPRIKA",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 154,
+      "category": "Obst & Gemüse"
+    }
+  ],
+  "total_cents": 1140
+}

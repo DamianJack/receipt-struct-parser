@@ -1,0 +1,71 @@
+{
+  "store": "REWE",
+  "date": "2021-05-10",
+  "items": [
+    {
+      "name": "ZWIEBELBROT",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 189,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "CHIABROETCHEN",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 39,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "KUERBISKERNBR",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 29,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "MEHRKORNBROETCH.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 29,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "SONNENBL. BROET.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 29,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "DG OLIVEN CHILI",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 250,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "SALAT GALLO",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "SKYR ERDBEER 0,2",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 159,
+      "category": "Milchprodukte"
+    }
+  ],
+  "total_cents": 923
+}

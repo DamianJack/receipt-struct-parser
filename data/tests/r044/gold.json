@@ -1,0 +1,63 @@
+{
+  "store": "Aldi",
+  "date": "2020-07-25",
+  "items": [
+    {
+      "name": "KULTURCHAMPIGNONS, BRAUN",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 173,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "TZATZIKI",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 115,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "JOGHURT NACH GRIECH. ART",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 193,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "SPREEWÄLDER KART. SALAT",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 154,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "OLIVENVARIATIONEN",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 115,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "PAPRIKA",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 121,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "FLADENBROT",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 82,
+      "category": "Brot & Backwaren"
+    }
+  ],
+  "total_cents": 953
+}

@@ -1,0 +1,39 @@
+{
+  "store": "REWE",
+  "date": "2023-04-15",
+  "items": [
+    {
+      "name": "BANANE BANDEROLE",
+      "kind": "product",
+      "quantity": 0.504,
+      "unit_price_cents": 149,
+      "amount_cents": 75,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "JAGDWURST",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 379,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "JA! MAASDAMER",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 299,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "BIO JOGURT NATUR",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 139,
+      "category": "Milchprodukte"
+    }
+  ],
+  "total_cents": 892
+}

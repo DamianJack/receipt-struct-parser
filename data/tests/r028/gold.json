@@ -1,0 +1,47 @@
+{
+  "store": "REWE",
+  "date": "2022-10-05",
+  "items": [
+    {
+      "name": "MAASDAMER",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 289,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "GERAMONT CLASSIC",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "TOMATE RISPE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 259,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "GURKE BIO",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 169,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "OTTO D. REICHE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 1399,
+      "category": "Sonstiges"
+    }
+  ],
+  "total_cents": 2315
+}

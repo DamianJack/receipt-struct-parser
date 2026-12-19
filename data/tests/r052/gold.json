@@ -1,0 +1,87 @@
+{
+  "store": "HIT",
+  "date": "2020-07-02",
+  "items": [
+    {
+      "name": "Harry Malz-Mehrk",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 97,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Krustenbrot",
+      "kind": "product",
+      "quantity": 0.526,
+      "unit_price_cents": 116,
+      "amount_cents": 61,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Lauchzw./Schl. B",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 79,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Bio Pure Ginger",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 965,
+      "category": "Getränke"
+    },
+    {
+      "name": "Chiquita Bananen",
+      "kind": "product",
+      "quantity": 0.876,
+      "unit_price_cents": 199,
+      "amount_cents": 174,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Aprikosen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 195,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Bio Zitronen PK",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 244,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Eat Happy Sushi",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 486,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Frischkäse Curry",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 399,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Bio Paprika Mix",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 339,
+      "category": "Obst & Gemüse"
+    }
+  ],
+  "total_cents": 3039
+}

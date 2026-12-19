@@ -1,0 +1,15 @@
+{
+  "store": "dm",
+  "date": null,
+  "items": [
+    {
+      "name": "Visiomax Kombi Hyal. 360ml",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 795,
+      "category": "Haushalt"
+    }
+  ],
+  "total_cents": 795
+}

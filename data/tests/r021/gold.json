@@ -1,0 +1,55 @@
+{
+  "store": "REWE",
+  "date": "2020-09-26",
+  "items": [
+    {
+      "name": "SOMMER MIX OBST",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Nachtr. Preiskorrekt",
+      "kind": "discount",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": -119,
+      "category": null
+    },
+    {
+      "name": "RUEGENER BADEJ",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 179,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "BESOS DE FUET",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 300,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "SALAT VEGETAR.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 179,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "KOELLN BIO HAFER 1,89",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 189,
+      "category": "Vorrat & Konserven"
+    }
+  ],
+  "total_cents": 927
+}

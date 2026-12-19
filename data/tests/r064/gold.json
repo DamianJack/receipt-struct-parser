@@ -1,0 +1,87 @@
+{
+  "store": "HIT",
+  "date": "2024-05-11",
+  "items": [
+    {
+      "name": "Oregano",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 89,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Knoblauch rosa",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 179,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Champig. Creme",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 249,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Mutti Passata",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 159,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Gehacktes R/S",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 281,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "GLB Schinken-Pfeffer",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 499,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Milr. Reibek. Apfl",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 259,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Weih. Sahne z. K",
+      "kind": "product",
+      "quantity": 2,
+      "unit_price_cents": 155,
+      "amount_cents": 310,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "R. to go Granatap",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Getränke"
+    },
+    {
+      "name": "Pfand",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 25,
+      "category": null
+    }
+  ],
+  "total_cents": 2249
+}

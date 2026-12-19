@@ -1,0 +1,127 @@
+{
+  "store": "Penny",
+  "date": "2020-06-25",
+  "items": [
+    {
+      "name": "HÄ-Min.-Schnit.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 299,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "SCHINKENFL. WURST",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 299,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Lindenhof Käse",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "GRUENLAENDER SCH",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 129,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "RUST. ROGGENMISCH",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 129,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Weizen Sandwich",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 89,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "BK Toastbrötchen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 89,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "HERINGSROELLCHEN",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 169,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Zitrone",
+      "kind": "product",
+      "quantity": 4,
+      "unit_price_cents": 69,
+      "amount_cents": 276,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Bananen",
+      "kind": "product",
+      "quantity": 1.146,
+      "unit_price_cents": 115,
+      "amount_cents": 132,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Ingwer",
+      "kind": "product",
+      "quantity": 0.24,
+      "unit_price_cents": 690,
+      "amount_cents": 166,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Knoblauch 200g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 129,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "SPAN. MEERSALZ",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 149,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Peanutbutter cru",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "ZAHN-U. ZAHNFLEI.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 395,
+      "category": "Haushalt"
+    }
+  ],
+  "total_cents": 2848
+}

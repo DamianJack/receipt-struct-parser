@@ -1,0 +1,55 @@
+{
+  "store": "REWE",
+  "date": "2020-07-23",
+  "items": [
+    {
+      "name": "BANANE CHIQUITA",
+      "kind": "product",
+      "quantity": 0.922,
+      "unit_price_cents": 185,
+      "amount_cents": 171,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "KOHLRABI",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 64,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "COCA COLA ZERO",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 106,
+      "category": "Getränke"
+    },
+    {
+      "name": "PFAND",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 15,
+      "category": null
+    },
+    {
+      "name": "MEZZO MIX PET",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 106,
+      "category": "Getränke"
+    },
+    {
+      "name": "PFAND",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 15,
+      "category": null
+    }
+  ],
+  "total_cents": 477
+}

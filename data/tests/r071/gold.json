@@ -1,0 +1,47 @@
+{
+  "store": "Penny",
+  "date": "2020-07-04",
+  "items": [
+    {
+      "name": "ZWIEBELBAGUETTE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 89,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "BBQ-KARTOFF. ZW.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 239,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "HERINGSROELLCHEN",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 139,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Champignon braun",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 119,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "MwSt.-Senkung 7->5%",
+      "kind": "discount",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": -11,
+      "category": null
+    }
+  ],
+  "total_cents": 575
+}

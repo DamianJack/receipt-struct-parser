@@ -1,0 +1,127 @@
+{
+  "store": "HIT",
+  "date": "2020-07-17",
+  "items": [
+    {
+      "name": "Nackensteak Ariz",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 519,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Nackensteak Zwie",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 519,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Schwälb. Fri. Jogh",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 77,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Mini Brebiou",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 399,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Red Storm",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 535,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "KM Honey Peppers",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 195,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Bücher, Zeitschr",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 890,
+      "category": "Sonstiges"
+    },
+    {
+      "name": "Gurken Stück",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 77,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Sonnenk.-Batzen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 185,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Champig. Creme",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 175,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Walnußkerne extr",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 439,
+      "category": "Snacks & Süßes"
+    },
+    {
+      "name": "Vitalsalat",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 97,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "KM Eiersalat",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 185,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Radieschen BD",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 38,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Bio Bananen",
+      "kind": "product",
+      "quantity": 0.8,
+      "unit_price_cents": 195,
+      "amount_cents": 156,
+      "category": "Obst & Gemüse"
+    }
+  ],
+  "total_cents": 4486
+}

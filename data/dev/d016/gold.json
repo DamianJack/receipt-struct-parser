@@ -1,0 +1,23 @@
+{
+  "store": "dm",
+  "date": "2021-07-23",
+  "items": [
+    {
+      "name": "dmBio Grüner Tee Chun Mee",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 245,
+      "category": "Getränke"
+    },
+    {
+      "name": "ListerineMS CoolMintMild 600ml",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 445,
+      "category": "Haushalt"
+    }
+  ],
+  "total_cents": 690
+}

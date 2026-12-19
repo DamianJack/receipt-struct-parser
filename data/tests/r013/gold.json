@@ -1,0 +1,15 @@
+{
+  "store": "dm",
+  "date": "2019-03-30",
+  "items": [
+    {
+      "name": "Sensodyne ZC ProSchmelz 100ml",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 325,
+      "category": "Haushalt"
+    }
+  ],
+  "total_cents": 325
+}

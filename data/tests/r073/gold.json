@@ -1,0 +1,23 @@
+{
+  "store": "Penny",
+  "date": "2020-07-18",
+  "items": [
+    {
+      "name": "STEINOFENBAGUET.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 95,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "MwSt.-Senkung 7->5%",
+      "kind": "discount",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": -2,
+      "category": null
+    }
+  ],
+  "total_cents": 93
+}

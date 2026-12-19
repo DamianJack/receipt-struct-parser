@@ -1,0 +1,23 @@
+{
+  "store": "REWE",
+  "date": "2024-07-25",
+  "items": [
+    {
+      "name": "MIO MIO MATE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 95,
+      "category": "Getränke"
+    },
+    {
+      "name": "PFAND",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 15,
+      "category": null
+    }
+  ],
+  "total_cents": 110
+}

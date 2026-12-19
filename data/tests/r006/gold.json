@@ -1,0 +1,23 @@
+{
+  "store": "dm",
+  "date": "2022-11-04",
+  "items": [
+    {
+      "name": "dmBio Grüner Tee Chun Mee",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 265,
+      "category": "Getränke"
+    },
+    {
+      "name": "Teaya Taste my New Zealand 34g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 245,
+      "category": "Getränke"
+    }
+  ],
+  "total_cents": 510
+}

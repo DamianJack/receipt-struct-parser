@@ -1,0 +1,31 @@
+{
+  "store": "Penny",
+  "date": "2020-10-01",
+  "items": [
+    {
+      "name": "Naturjogh. 3,5%",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 69,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Gustoria Pommes",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 159,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "MwSt.-Senkung 7->5%",
+      "kind": "discount",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": -4,
+      "category": null
+    }
+  ],
+  "total_cents": 224
+}

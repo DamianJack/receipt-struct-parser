@@ -1,0 +1,31 @@
+{
+  "store": "dm",
+  "date": "2022-12-29",
+  "items": [
+    {
+      "name": "dmBio Grüner Tee Chun Mee",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 265,
+      "category": "Getränke"
+    },
+    {
+      "name": "Bio Cupper Be Happy Gewürztee",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 295,
+      "category": "Getränke"
+    },
+    {
+      "name": "essence Nagelkleber fix it!",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 275,
+      "category": "Haushalt"
+    }
+  ],
+  "total_cents": 835
+}

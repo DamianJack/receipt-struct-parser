@@ -1,0 +1,63 @@
+{
+  "store": "Aldi",
+  "date": "2026-11-24",
+  "items": [
+    {
+      "name": "Fettarme Milch 1,5",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 85,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Buttercroissant",
+      "kind": "product",
+      "quantity": 2,
+      "unit_price_cents": 35,
+      "amount_cents": 70,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Pizza Margherita",
+      "kind": "product",
+      "quantity": 2,
+      "unit_price_cents": 89,
+      "amount_cents": 178,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Halber Zopf",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 99,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Eier Bodenh. 18er",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 419,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Eigenmarke: Pfand",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": -25,
+      "category": null
+    },
+    {
+      "name": "Eigenmarke: Pfand",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": -100,
+      "category": null
+    }
+  ],
+  "total_cents": 726
+}

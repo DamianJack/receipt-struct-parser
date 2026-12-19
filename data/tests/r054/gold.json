@@ -1,0 +1,119 @@
+{
+  "store": "HIT",
+  "date": "2020-07-13",
+  "items": [
+    {
+      "name": "DeliGenOlivWeiKä",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 245,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "DeliGenussAlbond",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 294,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Äpfel Schale",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 244,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Sonnenk.-Batzen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 185,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Walnusskerne",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 293,
+      "category": "Snacks & Süßes"
+    },
+    {
+      "name": "Eat Happy Sushi",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 683,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Romatomaten",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 135,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Himbeeren",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 369,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Frischfisch \"Meer-Bar\"",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 1186,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "BGL Joghurt 4%",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 77,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Kräuterhexe Käse",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 349,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "CLIP & CLOSE 3D",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 415,
+      "category": "Haushalt"
+    },
+    {
+      "name": "Bio Bananen",
+      "kind": "product",
+      "quantity": 1.03,
+      "unit_price_cents": 195,
+      "amount_cents": 201,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Avocados Stück",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 116,
+      "category": "Obst & Gemüse"
+    }
+  ],
+  "total_cents": 4792
+}

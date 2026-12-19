@@ -1,0 +1,63 @@
+{
+  "store": "Kaufland",
+  "date": "2025-11-17",
+  "items": [
+    {
+      "name": "KLC. Frischeiwaffel",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 149,
+      "category": "Snacks & Süßes"
+    },
+    {
+      "name": "Volvic Naturelle",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 99,
+      "category": "Getränke"
+    },
+    {
+      "name": "Pfandartikel",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 25,
+      "category": null
+    },
+    {
+      "name": "Äpfel",
+      "kind": "product",
+      "quantity": 0.388,
+      "unit_price_cents": null,
+      "amount_cents": 116,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "1 Cent OuG Beutel",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 1,
+      "category": "Haushalt"
+    },
+    {
+      "name": "Möhren",
+      "kind": "product",
+      "quantity": 0.17,
+      "unit_price_cents": null,
+      "amount_cents": 30,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Alpro Sojajoghurt",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Milchprodukte"
+    }
+  ],
+  "total_cents": 619
+}

@@ -1,0 +1,23 @@
+{
+  "store": "REWE",
+  "date": "2022-06-10",
+  "items": [
+    {
+      "name": "MANGO",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 111,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "ROSENKOHL",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 169,
+      "category": "Obst & Gemüse"
+    }
+  ],
+  "total_cents": 280
+}

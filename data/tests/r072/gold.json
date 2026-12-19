@@ -1,0 +1,63 @@
+{
+  "store": "Penny",
+  "date": "2020-07-11",
+  "items": [
+    {
+      "name": "SAN FABIO MOZZAR",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 59,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Columbus Eier Fr",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 169,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "PENNY H-MILCH",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 71,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "JOGHURT GRIECH",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Mandarin Orangen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 95,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "BIO APFELMUS",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 99,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "MwSt.-Senkung 7->5%",
+      "kind": "discount",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": -13,
+      "category": null
+    }
+  ],
+  "total_cents": 679
+}

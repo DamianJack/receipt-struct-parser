@@ -1,0 +1,31 @@
+{
+  "store": "REWE",
+  "date": "2021-04-15",
+  "items": [
+    {
+      "name": "DG OLIVEN CHILI",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 250,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "SALAT GALLO",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "CIDER APPLE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 299,
+      "category": "Getränke"
+    }
+  ],
+  "total_cents": 748
+}

@@ -1,0 +1,15 @@
+{
+  "store": "Rossmann",
+  "date": "2021-07-23",
+  "items": [
+    {
+      "name": "VEET FOR MEN GELCREM",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 675,
+      "category": "Haushalt"
+    }
+  ],
+  "total_cents": 675
+}

@@ -1,0 +1,31 @@
+{
+  "store": "Rossmann",
+  "date": "2020-09-22",
+  "items": [
+    {
+      "name": "ACUMED KOMBI HYALURO",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 799,
+      "category": "Haushalt"
+    },
+    {
+      "name": "DR.BEST ZB INTER A M",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Haushalt"
+    },
+    {
+      "name": "3% AUF ALLES",
+      "kind": "discount",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": -30,
+      "category": null
+    }
+  ],
+  "total_cents": 968
+}

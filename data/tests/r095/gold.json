@@ -1,0 +1,143 @@
+{
+  "store": "Lidl",
+  "date": "2002-06-26",
+  "items": [
+    {
+      "name": "KARTOFFELN 2 KG",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 79,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "ERDBEER BANANEN KONF",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 99,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "EIER GR. M 10ER DD",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 65,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "EIER GR. M 10ER DD",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 65,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "ALPENL. JOGHURT 1",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 29,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "H-MILCH 3,5",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 55,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "H-MILCH 3,5",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 55,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "LEBENSMITTEL",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 85,
+      "category": "Sonstiges"
+    },
+    {
+      "name": "ALPENL. JOGHURT 1",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 29,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "ALPENL. JOGHURT 1",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 29,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "ALPENL. JOGHURT 1",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 29,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "H-SAUERRAHM",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 39,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "KAFFEES. KÄNNCHEN",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 34,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "KAFFEES. KÄNNCHEN",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 34,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "LEINSAMENBR.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 59,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "DAS MILDE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 59,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "CROISSANT HOERNCHEN",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 89,
+      "category": "Brot & Backwaren"
+    }
+  ],
+  "total_cents": 933
+}

@@ -1,0 +1,23 @@
+{
+  "store": "Lidl",
+  "date": null,
+  "items": [
+    {
+      "name": "Cola 0% Zucker 0,33l",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 39,
+      "category": "Getränke"
+    },
+    {
+      "name": "Pfand 0,25 EW",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 25,
+      "category": null
+    }
+  ],
+  "total_cents": 64
+}

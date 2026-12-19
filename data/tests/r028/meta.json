@@ -1,0 +1,9 @@
+{
+  "source": "openpdf",
+  "original_file": "receipt (1057).pdf",
+  "openpdf_id": "openpdf_1057",
+  "store": "REWE",
+  "dataset": "prithivMLmods/Openpdf-MultiReceipt-1K",
+  "license": "Apache-2.0",
+  "annotator": "RuiSheng He"
+}

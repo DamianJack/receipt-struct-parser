@@ -1,0 +1,39 @@
+{
+  "store": "REWE",
+  "date": "2021-01-13",
+  "items": [
+    {
+      "name": "RUCHMEHLBROT",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "D. GENUSS FUET",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 300,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "SALAT VEGETAR.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 179,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "COOKIES&CREAM",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 229,
+      "category": "Snacks & Süßes"
+    }
+  ],
+  "total_cents": 907
+}

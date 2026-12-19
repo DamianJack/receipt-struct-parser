@@ -1,0 +1,119 @@
+{
+  "store": "HIT",
+  "date": "2020-07-21",
+  "items": [
+    {
+      "name": "Eier S-M braun B",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 195,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Deli Genuss Oliv",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 245,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Frischfisch \"Meer-Bar\"",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 1172,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Eat Happy Sushi",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 683,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Formaggio Peper.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 389,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "ja! Mandeln gesti",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 96,
+      "category": "Snacks & Süßes"
+    },
+    {
+      "name": "Sonnenk.-Batzen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 185,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "ja! Mandeln gesti",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 96,
+      "category": "Snacks & Süßes"
+    },
+    {
+      "name": "AN Joghurt 3,7%",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 95,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Rispentomaten",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 224,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Le Roulé Ananas",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 319,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Heidelbeeren",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 585,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Bio Roucoulons",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 269,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Gurken Stück",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 57,
+      "category": "Obst & Gemüse"
+    }
+  ],
+  "total_cents": 4610
+}

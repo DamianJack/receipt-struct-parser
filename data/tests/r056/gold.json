@@ -1,0 +1,87 @@
+{
+  "store": "HIT",
+  "date": "2020-07-24",
+  "items": [
+    {
+      "name": "Heidelbeeren",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 585,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Äpfel Schale",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 244,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Aprikosen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 195,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Pfannenfrikadelle",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 293,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Garnele",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 293,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Roulé Cranberry",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 319,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Bergkäse",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 329,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Tortel. Ric. e Spi",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 244,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "BB Joghurt mild",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 97,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Sonnenk.-Batzen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 185,
+      "category": "Brot & Backwaren"
+    }
+  ],
+  "total_cents": 2784
+}

@@ -1,0 +1,31 @@
+{
+  "store": "dm",
+  "date": "2023-01-21",
+  "items": [
+    {
+      "name": "Cupper Weisser Tee u. Himb. 34g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 295,
+      "category": "Getränke"
+    },
+    {
+      "name": "dmBio Schwarzer Tee",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 95,
+      "category": "Getränke"
+    },
+    {
+      "name": "Oral-B Zahnfl./-schmelz Orig.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 395,
+      "category": "Haushalt"
+    }
+  ],
+  "total_cents": 785
+}

@@ -1,0 +1,23 @@
+{
+  "store": "REWE",
+  "date": "2021-02-03",
+  "items": [
+    {
+      "name": "FRISCHK. M. PEP.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 200,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "SALAT VEGETAR.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 179,
+      "category": "Vorrat & Konserven"
+    }
+  ],
+  "total_cents": 379
+}

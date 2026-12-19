@@ -1,0 +1,159 @@
+{
+  "store": "Lidl",
+  "date": null,
+  "items": [
+    {
+      "name": "Bio Entrecote",
+      "kind": "product",
+      "quantity": 0.245,
+      "unit_price_cents": 2799,
+      "amount_cents": 686,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Bio Rumpsteak",
+      "kind": "product",
+      "quantity": 0.243,
+      "unit_price_cents": 2799,
+      "amount_cents": 680,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Bio Rumpsteak",
+      "kind": "product",
+      "quantity": 0.244,
+      "unit_price_cents": 2799,
+      "amount_cents": 683,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Schweineb. Schwarte",
+      "kind": "product",
+      "quantity": 1.184,
+      "unit_price_cents": 549,
+      "amount_cents": 650,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Staudensellerie",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 159,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Romana Salat",
+      "kind": "product",
+      "quantity": 2,
+      "unit_price_cents": 159,
+      "amount_cents": 318,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Bio Zucchini",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Kohlrabi",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 49,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Bio Champignons",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 219,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Kiwi Gold",
+      "kind": "product",
+      "quantity": 4,
+      "unit_price_cents": 69,
+      "amount_cents": 276,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Dips Guacamole",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 159,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Biol. Butter mildge.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 349,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Eier 10er Freilandh.",
+      "kind": "product",
+      "quantity": 2,
+      "unit_price_cents": 239,
+      "amount_cents": 478,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Blütenhonig flüssig",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 299,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Walnusskerne",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 299,
+      "category": "Snacks & Süßes"
+    },
+    {
+      "name": "Cashewkerne 200g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 239,
+      "category": "Snacks & Süßes"
+    },
+    {
+      "name": "Weltmeisterbr.",
+      "kind": "product",
+      "quantity": 2,
+      "unit_price_cents": 45,
+      "amount_cents": 90,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Hähn.-Geschnetzeltes",
+      "kind": "product",
+      "quantity": 2,
+      "unit_price_cents": 379,
+      "amount_cents": 758,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "White Tiger Garnelen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 499,
+      "category": "Fleisch & Fisch"
+    }
+  ],
+  "total_cents": 7089
+}

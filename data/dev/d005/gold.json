@@ -1,0 +1,23 @@
+{
+  "store": "dm",
+  "date": "2020-10-14",
+  "items": [
+    {
+      "name": "Foto-Paradies Passbild Sofort",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 695,
+      "category": "Sonstiges"
+    },
+    {
+      "name": "MwSt. Vorteil Satz 1",
+      "kind": "discount",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": -18,
+      "category": null
+    }
+  ],
+  "total_cents": 677
+}

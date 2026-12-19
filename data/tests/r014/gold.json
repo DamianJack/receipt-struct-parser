@@ -1,0 +1,55 @@
+{
+  "store": "dm",
+  "date": "2021-06-18",
+  "items": [
+    {
+      "name": "dmBio Grüner Tee Chun Mee",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 245,
+      "category": "Getränke"
+    },
+    {
+      "name": "ListerineMS CoolMintMild 600ml",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 445,
+      "category": "Haushalt"
+    },
+    {
+      "name": "dmBio Haferflocken Großbl. 500g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 115,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Visiomax Kombi Hyal. 360ml",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 795,
+      "category": "Haushalt"
+    },
+    {
+      "name": "koawach Pur 100g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 395,
+      "category": "Getränke"
+    },
+    {
+      "name": "Bad Heilbr. Mate Pur Tee 27g",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 195,
+      "category": "Getränke"
+    }
+  ],
+  "total_cents": 2190
+}

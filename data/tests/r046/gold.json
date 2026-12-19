@@ -1,0 +1,47 @@
+{
+  "store": "Aldi",
+  "date": "2022-05-05",
+  "items": [
+    {
+      "name": "BIO AGAVENDICKSAFT",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 239,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "GURKEN",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 39,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "JOGHURT NACH GRIECH. ART",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 179,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "DAS PURE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 169,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "BUTTERTOAST",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 89,
+      "category": "Brot & Backwaren"
+    }
+  ],
+  "total_cents": 715
+}

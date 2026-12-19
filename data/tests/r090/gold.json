@@ -1,0 +1,23 @@
+{
+  "store": "Kaufland",
+  "date": null,
+  "items": [
+    {
+      "name": "TaTü Box 100Bl 4lg",
+      "kind": "product",
+      "quantity": 3,
+      "unit_price_cents": 85,
+      "amount_cents": 255,
+      "category": "Haushalt"
+    },
+    {
+      "name": "Madeleines Rosinen",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 249,
+      "category": "Brot & Backwaren"
+    }
+  ],
+  "total_cents": 504
+}

@@ -1,0 +1,55 @@
+{
+  "store": "Lidl",
+  "date": null,
+  "items": [
+    {
+      "name": "TomateStrau. kg",
+      "kind": "product",
+      "quantity": 0.486,
+      "unit_price_cents": 77,
+      "amount_cents": 37,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Bioland Hähn. Flügel",
+      "kind": "product",
+      "quantity": 0.556,
+      "unit_price_cents": 711,
+      "amount_cents": 395,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Milchdrink Vanille",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 69,
+      "category": "Getränke"
+    },
+    {
+      "name": "Pfand 0,25 7% EM",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 25,
+      "category": null
+    },
+    {
+      "name": "Laugeneck",
+      "kind": "product",
+      "quantity": 0.79,
+      "unit_price_cents": 200,
+      "amount_cents": 158,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Käse-Lau. stange",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 59,
+      "category": "Brot & Backwaren"
+    }
+  ],
+  "total_cents": 743
+}

@@ -1,0 +1,87 @@
+{
+  "store": "HIT",
+  "date": "2020-11-02",
+  "items": [
+    {
+      "name": "Goldmännchen Tee",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 263,
+      "category": "Getränke"
+    },
+    {
+      "name": "Baguette Tomate",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 125,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Stuttgarter Maul",
+      "kind": "product",
+      "quantity": 0.274,
+      "unit_price_cents": 1265,
+      "amount_cents": 347,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Bärlauchmault",
+      "kind": "product",
+      "quantity": 0.376,
+      "unit_price_cents": 1422,
+      "amount_cents": 535,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Sirt Sahnejoghurt",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 273,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "Eat Happy Sushi",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 712,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Mangold",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 244,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Frischfisch \"Meer-Bar\"",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 2003,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Zwiebeln",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 234,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Frischfisch \"Meer-Bar\"",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 624,
+      "category": "Milchprodukte"
+    }
+  ],
+  "total_cents": 5360
+}

@@ -1,0 +1,39 @@
+{
+  "store": "REWE",
+  "date": "2020-12-18",
+  "items": [
+    {
+      "name": "RUCHMEHLBROT",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 199,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "FRISCHK. M. PEP.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 200,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "SALAT VEGETAR.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 179,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "MANGO 7ER",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 166,
+      "category": "Obst & Gemüse"
+    }
+  ],
+  "total_cents": 744
+}

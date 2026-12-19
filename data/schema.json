@@ -1,0 +1,359 @@
+{
+  "Receipt": {
+    "$defs": {
+      "Item": {
+        "properties": {
+          "name": {
+            "minLength": 1,
+            "title": "Name",
+            "type": "string"
+          },
+          "kind": {
+            "default": "product",
+            "enum": [
+              "product",
+              "discount",
+              "deposit"
+            ],
+            "title": "Kind",
+            "type": "string"
+          },
+          "quantity": {
+            "default": 1.0,
+            "exclusiveMinimum": 0,
+            "title": "Quantity",
+            "type": "number"
+          },
+          "unit_price_cents": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Unit Price Cents"
+          },
+          "amount_cents": {
+            "title": "Amount Cents",
+            "type": "integer"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "enum": [
+                  "Obst & Gemüse",
+                  "Milchprodukte",
+                  "Fleisch & Fisch",
+                  "Brot & Backwaren",
+                  "Getränke",
+                  "Snacks & Süßes",
+                  "Haushalt",
+                  "Vorrat & Konserven",
+                  "Sonstiges"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Category"
+          },
+          "confidence": {
+            "additionalProperties": {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            "title": "Confidence",
+            "type": "object"
+          }
+        },
+        "required": [
+          "name",
+          "amount_cents"
+        ],
+        "title": "Item",
+        "type": "object"
+      }
+    },
+    "properties": {
+      "store": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Store"
+      },
+      "date": {
+        "anyOf": [
+          {
+            "format": "date",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Date"
+      },
+      "items": {
+        "items": {
+          "$ref": "#/$defs/Item"
+        },
+        "minItems": 1,
+        "title": "Items",
+        "type": "array"
+      },
+      "total_cents": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Total Cents"
+      },
+      "confidence": {
+        "additionalProperties": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "title": "Confidence",
+        "type": "object"
+      }
+    },
+    "required": [
+      "items"
+    ],
+    "title": "Receipt",
+    "type": "object"
+  },
+  "ExtractResponse": {
+    "$defs": {
+      "Item": {
+        "properties": {
+          "name": {
+            "minLength": 1,
+            "title": "Name",
+            "type": "string"
+          },
+          "kind": {
+            "default": "product",
+            "enum": [
+              "product",
+              "discount",
+              "deposit"
+            ],
+            "title": "Kind",
+            "type": "string"
+          },
+          "quantity": {
+            "default": 1.0,
+            "exclusiveMinimum": 0,
+            "title": "Quantity",
+            "type": "number"
+          },
+          "unit_price_cents": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Unit Price Cents"
+          },
+          "amount_cents": {
+            "title": "Amount Cents",
+            "type": "integer"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "enum": [
+                  "Obst & Gemüse",
+                  "Milchprodukte",
+                  "Fleisch & Fisch",
+                  "Brot & Backwaren",
+                  "Getränke",
+                  "Snacks & Süßes",
+                  "Haushalt",
+                  "Vorrat & Konserven",
+                  "Sonstiges"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Category"
+          },
+          "confidence": {
+            "additionalProperties": {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            "title": "Confidence",
+            "type": "object"
+          }
+        },
+        "required": [
+          "name",
+          "amount_cents"
+        ],
+        "title": "Item",
+        "type": "object"
+      },
+      "Receipt": {
+        "properties": {
+          "store": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Store"
+          },
+          "date": {
+            "anyOf": [
+              {
+                "format": "date",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Date"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/$defs/Item"
+            },
+            "minItems": 1,
+            "title": "Items",
+            "type": "array"
+          },
+          "total_cents": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Total Cents"
+          },
+          "confidence": {
+            "additionalProperties": {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            "title": "Confidence",
+            "type": "object"
+          }
+        },
+        "required": [
+          "items"
+        ],
+        "title": "Receipt",
+        "type": "object"
+      }
+    },
+    "properties": {
+      "status": {
+        "enum": [
+          "ok",
+          "flagged",
+          "failed"
+        ],
+        "title": "Status",
+        "type": "string"
+      },
+      "data": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/Receipt"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null
+      },
+      "errors": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Errors",
+        "type": "array"
+      },
+      "input_type": {
+        "default": "image",
+        "enum": [
+          "image",
+          "text"
+        ],
+        "title": "Input Type",
+        "type": "string"
+      },
+      "source_text": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Source Text"
+      },
+      "extractor": {
+        "default": "unknown",
+        "title": "Extractor",
+        "type": "string"
+      },
+      "timings_ms": {
+        "additionalProperties": {
+          "type": "number"
+        },
+        "title": "Timings Ms",
+        "type": "object"
+      }
+    },
+    "required": [
+      "status"
+    ],
+    "title": "ExtractResponse",
+    "type": "object"
+  }
+}

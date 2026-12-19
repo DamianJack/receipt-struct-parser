@@ -1,0 +1,31 @@
+{
+  "store": "REWE",
+  "date": "2020-10-05",
+  "items": [
+    {
+      "name": "SALAT VEGETAR.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 179,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "MANGO 7ER",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 156,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "BIO JOGHURT 3,8%",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 87,
+      "category": "Milchprodukte"
+    }
+  ],
+  "total_cents": 422
+}

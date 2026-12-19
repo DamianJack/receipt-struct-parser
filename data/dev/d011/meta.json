@@ -1,0 +1,9 @@
+{
+  "source": "openpdf",
+  "original_file": "receipt (626).pdf",
+  "openpdf_id": "openpdf_0626",
+  "store": "dm",
+  "dataset": "prithivMLmods/Openpdf-MultiReceipt-1K",
+  "license": "Apache-2.0",
+  "annotator": "RuiSheng He"
+}

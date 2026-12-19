@@ -1,0 +1,71 @@
+{
+  "store": "REWE",
+  "date": "2024-07-25",
+  "items": [
+    {
+      "name": "BAERLAUCHREBELL",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 479,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "OBAZDA KLASSIK",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 219,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "G. OLIVEN KNOB.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 219,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "THUNFISCH IN GUS",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 279,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "LANDSB. SCHWARZB.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 75,
+      "category": "Getränke"
+    },
+    {
+      "name": "PFAND",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 8,
+      "category": null
+    },
+    {
+      "name": "LANDSB. MAIBOCK",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 75,
+      "category": "Getränke"
+    },
+    {
+      "name": "PFAND",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 8,
+      "category": null
+    }
+  ],
+  "total_cents": 1362
+}

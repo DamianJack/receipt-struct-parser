@@ -1,0 +1,87 @@
+{
+  "store": "Aldi",
+  "date": "2026-12-11",
+  "items": [
+    {
+      "name": "Miwa nat. 1,5l",
+      "kind": "product",
+      "quantity": 2,
+      "unit_price_cents": 29,
+      "amount_cents": 58,
+      "category": "Getränke"
+    },
+    {
+      "name": "Pfand",
+      "kind": "deposit",
+      "quantity": 2,
+      "unit_price_cents": 25,
+      "amount_cents": 50,
+      "category": null
+    },
+    {
+      "name": "Rispentomaten lose",
+      "kind": "product",
+      "quantity": 0.636,
+      "unit_price_cents": 229,
+      "amount_cents": 146,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "BioTomaten gehackt",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 65,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "Hähn. Flügel XXL",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 549,
+      "category": "Fleisch & Fisch"
+    },
+    {
+      "name": "Eigenmarke: Pfand",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": -125,
+      "category": null
+    },
+    {
+      "name": "Eigenmarke: Pfand",
+      "kind": "deposit",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": -25,
+      "category": null
+    },
+    {
+      "name": "Eisbergsalat",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 99,
+      "category": "Obst & Gemüse"
+    },
+    {
+      "name": "Apfelecke",
+      "kind": "product",
+      "quantity": 2,
+      "unit_price_cents": 69,
+      "amount_cents": 138,
+      "category": "Brot & Backwaren"
+    },
+    {
+      "name": "Pizza Margherita",
+      "kind": "product",
+      "quantity": 2,
+      "unit_price_cents": 89,
+      "amount_cents": 178,
+      "category": "Brot & Backwaren"
+    }
+  ],
+  "total_cents": 1133
+}

@@ -1,0 +1,9 @@
+{
+  "source": "openpdf",
+  "original_file": "receipt (707).pdf",
+  "openpdf_id": "openpdf_0707",
+  "store": "go asia",
+  "dataset": "prithivMLmods/Openpdf-MultiReceipt-1K",
+  "license": "Apache-2.0",
+  "annotator": "RuiSheng He"
+}

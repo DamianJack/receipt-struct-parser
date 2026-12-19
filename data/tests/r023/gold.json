@@ -1,0 +1,47 @@
+{
+  "store": "REWE",
+  "date": "2020-11-13",
+  "items": [
+    {
+      "name": "GRUENLAENDER",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 109,
+      "category": "Milchprodukte"
+    },
+    {
+      "name": "DG OLIVEN CHILI",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 250,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "WALNUSSKERNE",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 359,
+      "category": "Snacks & Süßes"
+    },
+    {
+      "name": "AGAVENDICKSAFT",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 185,
+      "category": "Vorrat & Konserven"
+    },
+    {
+      "name": "MANDELN GESTIFT.",
+      "kind": "product",
+      "quantity": 1,
+      "unit_price_cents": null,
+      "amount_cents": 192,
+      "category": "Snacks & Süßes"
+    }
+  ],
+  "total_cents": 1095
+}

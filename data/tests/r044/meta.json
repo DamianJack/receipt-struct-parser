@@ -1,0 +1,9 @@
+{
+  "source": "openpdf",
+  "original_file": "receipt (346).pdf",
+  "openpdf_id": "openpdf_0346",
+  "store": "Aldi",
+  "dataset": "prithivMLmods/Openpdf-MultiReceipt-1K",
+  "license": "Apache-2.0",
+  "annotator": "RuiSheng He"
+}
