@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 from pydantic import ValidationError
 
-from app.schemas import ExtractResponse, Receipt
+from receipt_parser.core.schemas import ExtractResponse, Receipt
 
 TIMEZONE = ZoneInfo("Europe/Berlin")
 DEFAULT_TOLERANCE_CENTS = 0

@@ -1,0 +1,17 @@
+# What the running service needs (used by the Dockerfile)
+pydantic>=2.7,<3
+tzdata
+fastapi>=0.110
+uvicorn[standard]
+python-multipart
+pytesseract
+opencv-python-headless
+pillow
+pillow-heif
+rapidfuzz
+numpy
+# BiLSTM-CRF extractor (CPU build keeps the image small:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu)
+torch
+# LLM extractor talks to Ollama over HTTP
+httpx

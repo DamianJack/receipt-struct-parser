@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "receipt-parser"
+version = "0.2.0"
+description = "Schema-constrained extraction of German supermarket receipts"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.7,<3",
+    "tzdata",
+    "fastapi>=0.110",
+    "uvicorn[standard]",
+    "python-multipart",
+    "pytesseract",
+    "opencv-python-headless",
+    "pillow",
+    "pillow-heif",
+    "rapidfuzz",
+    "numpy",
+    "torch",
+    "httpx",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"receipt_parser.api" = ["swagger_ui/*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

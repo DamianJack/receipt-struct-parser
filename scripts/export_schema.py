@@ -3,9 +3,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "src"))
 
-from app.schemas import ExtractResponse, Receipt  # noqa: E402
+from receipt_parser.core.schemas import ExtractResponse, Receipt  # noqa: E402
 
 schemas = {
     "Receipt": Receipt.model_json_schema(),

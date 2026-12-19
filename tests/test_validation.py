@@ -2,8 +2,8 @@ from datetime import date
 
 import pytest
 
-from app.schemas import ExtractResponse
-from app.validation import build_response, line_amount
+from receipt_parser.core.schemas import ExtractResponse
+from receipt_parser.core.validation import build_response, line_amount
 
 TODAY = date(2026, 12, 19)
 

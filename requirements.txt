@@ -8,3 +8,9 @@ huggingface_hub
 pymupdf
 pillow
 pillow-heif     # read iPhone HEIC photos
+
+# Stage 2: OCR, API, baselines (see requirements-api.txt)
+-r requirements-api.txt
+
+# Install the project itself (src/receipt_parser), editable
+-e .
