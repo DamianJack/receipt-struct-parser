@@ -126,7 +126,8 @@ def call_ollama(text: str) -> tuple[str, list[dict]]:
         "format": EXTRACTION_SCHEMA,          # <- the constraint
         "stream": False,
         "logprobs": True,
-        "options": {"temperature": 0},
+        # prompt + long OCR text + ~40 items of JSON exceed Ollama's default context
+        "options": {"temperature": 0, "num_ctx": 8192},
     }
     r = httpx.post(f"{OLLAMA_URL}/api/generate", json=payload, timeout=TIMEOUT)
     r.raise_for_status()
