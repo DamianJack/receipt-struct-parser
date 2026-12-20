@@ -8,14 +8,14 @@ RUN apt-get update \
  && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
-COPY requirements-api.txt .
-RUN pip install --no-cache-dir -r requirements-api.txt
-
+# CPU-only torch keeps the image small; everything else comes from pyproject.toml
+RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+COPY pyproject.toml ./
 COPY src ./src
+RUN pip install --no-cache-dir .
 COPY models ./models
 
 ENV RECEIPTS_DB=/data/receipts.db \
-    PYTHONPATH=/app/src \
     RECEIPT_PARSER_ROOT=/app \
     OMP_THREAD_LIMIT=1
 RUN mkdir -p /data

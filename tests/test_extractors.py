@@ -6,7 +6,6 @@ import pytest
 
 from receipt_parser.categorization import categorize
 from receipt_parser.baselines import rules
-from receipt_parser.models import llm
 from receipt_parser.pipeline import extract_text
 
 TODAY = date(2026, 12, 19)
@@ -76,29 +75,6 @@ def test_garbage_text_fails_cleanly():
 ])
 def test_categorize(name, cat):
     assert categorize(name)[0] == cat
-
-
-def test_llm_extractor_with_mocked_ollama(monkeypatch):
-    answer = {"store": "Penny", "date": "2020-06-25", "total_cents": 475,
-              "items": [{"name": "Lindenhof Käse", "kind": "product", "quantity": 1, "unit_price_cents": None,
-                         "amount_cents": 199, "category": "Milchprodukte"},
-                        {"name": "Zitrone", "kind": "product", "quantity": 4, "unit_price_cents": 69,
-                         "amount_cents": 276, "category": "Obst & Gemüse"}]}
-    sent = {}
-
-    class Resp:
-        def raise_for_status(self): pass
-        def json(self): return {"response": json.dumps(answer)}
-
-    def fake_post(url, json, timeout):
-        sent.update(json)
-        return Resp()
-
-    monkeypatch.setattr(llm.httpx, "post", fake_post)
-    resp = extract_text("PENNY\nLindenhof Käse 1,99 A\nZitrone 2,76 A\n4 Stk x 0,69\nSUMME 4,75\n25.06.2020", "llm", today=TODAY)
-    assert sent["format"]["properties"]["items"]["items"]["properties"]["category"]["enum"][0] == "Obst & Gemüse"
-    assert resp.status == "ok", resp.errors
-    assert resp.data.confidence["total_cents"] == 0.9      # agrees with rules
 
 
 def test_naive_floor_baseline_takes_every_price_line():

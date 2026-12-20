@@ -36,17 +36,18 @@ models/               trained weights (bilstm_crf.pt)
 results/              evaluation results (JSON per split/extractor), RESULTS.md, Word summary
 data/                 dev (20) and test (97) receipts, schema.json, data README
 scripts/              dataset tools: import, split, labeling tool, check_gold, schema export
-tests/                39 unit and API tests
+tests/                unit and API tests
 docs/                 ANNOTATION.md (labeling rules)
 ```
 
 ## Run it
 
 ```bash
-pip install -r requirements.txt          # also installs this package (editable)
+pip install -e ".[dev]"                  # package + test tools (one dependency list: pyproject.toml)
                                          # + Tesseract: brew install tesseract tesseract-lang
+                                         # dataset tools in scripts/: pip install -e ".[data]"
 uvicorn receipt_parser.api.main:app --reload    # open http://localhost:8000/docs (Swagger)
-pytest                                   # 39 tests
+pytest
 ```
 
 Docker (Tesseract included):
@@ -92,7 +93,9 @@ python -m receipt_parser.training.make_synthetic --n 5000      # data/synthetic/
 python -m receipt_parser.training.train_bilstm_crf --epochs 6  # models/bilstm_crf.pt, ~5 min on CPU
 ```
 
-**LLM**: `ollama pull qwen2.5:3b`, then `OLLAMA_MODEL=qwen2.5:3b uvicorn receipt_parser.api.main:app`.
+**LLM**: Ollama ≥ 0.12.11, `ollama pull qwen2.5:3b`, then `OLLAMA_MODEL=qwen2.5:3b uvicorn receipt_parser.api.main:app`.
+The generation schema is as strict as the Pydantic model (tested in `tests/test_llm.py`), and per-field
+confidence comes from the model's token log-probs (geometric mean over each field's tokens).
 
 ## Evaluation
 

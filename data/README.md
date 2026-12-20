@@ -127,7 +127,7 @@ Accuracy is reported on the 97 labeled test receipts only.
 ## Reproducing and extending
 
 ```bash
-pip install -r requirements.txt
+pip install -e ".[dev,data]"
 
 python scripts/openpdf_gallery.py     # download Openpdf and build a picking gallery (~750 MB, git-ignored)
 python scripts/split_openpdf.py       # import openpdf_selected.csv into tests/ and dev/
