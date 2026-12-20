@@ -2,6 +2,20 @@
 
 Scored with `python -m receipt_parser.evaluation.run` (metric definitions in `src/receipt_parser/evaluation/metrics.py`). Test = 97 hand-labeled receipts, final numbers only. Dev = 20 receipts used while building. All extractors get the same cached OCR text, so only the extractor differs.
 
+## Zero invalid outputs on 200 inputs (must-show)
+
+`python -m receipt_parser.evaluation.validity`: every input in `data/inputs_200/` (117 real photos,
+60 augmented photos, 15 typed receipt texts, 8 edge cases) goes through `POST /extract`; an output is
+valid if it is HTTP 200 JSON that passes the `ExtractResponse` schema.
+
+| Extractor | valid | invalid | ok / flagged / failed |
+|---|---|---|---|
+| rules | 200 / 200 | **0** | 96 / 95 / 9 |
+| bilstm_crf | 200 / 200 | **0** | 103 / 87 / 10 |
+
+"failed" is a valid output: it comes with a reason (e.g. the corrupted file, the blank image or the
+non-receipt text), never with broken JSON.
+
 ## Test set (97 receipts)
 
 | Metric | naive (floor) | rules | bilstm_crf |
