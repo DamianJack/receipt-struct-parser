@@ -1,4 +1,4 @@
-from app.redact import PLACEHOLDER, redact
+from receipt_parser.core.redact import PLACEHOLDER, redact
 
 
 def test_long_numbers_are_redacted():

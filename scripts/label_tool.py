@@ -9,12 +9,12 @@ from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS))
-sys.path.insert(0, str(SCRIPTS.parent))
+sys.path.insert(0, str(SCRIPTS.parent / "src"))
 
 from check_gold import all_cases, check_case  # noqa: E402
 from new_test_case import SPLITS, TEMPLATE  # noqa: E402
 
-from app.schemas import Category  # noqa: E402
+from receipt_parser.core.schemas import Category  # noqa: E402
 
 PAGE = SCRIPTS / "label_tool.html"
 CASE_ID = re.compile(r"^[rd]\d{3,}$")

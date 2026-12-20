@@ -5,13 +5,13 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from pydantic import ValidationError  # noqa: E402
 
-from app.schemas import Receipt  # noqa: E402
-from app.validation import check_business_rules, format_validation_error  # noqa: E402
+from receipt_parser.core.schemas import Receipt  # noqa: E402
+from receipt_parser.core.validation import check_business_rules, format_validation_error  # noqa: E402
 from new_test_case import SPLITS, TEMPLATE  # noqa: E402
 
 

@@ -2,6 +2,10 @@
 __pycache__/
 .pytest_cache/
 *.db
-results/
+results/ocr_cache/
 data/raw/
 data/inbox/
+
+data/synthetic/
+storage/
+*.egg-info/

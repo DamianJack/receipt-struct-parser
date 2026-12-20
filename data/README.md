@@ -35,7 +35,7 @@ renumbered, so existing references stay valid.
 
 ## Gold format
 
-`gold.json` is a `Receipt` from [`app/schemas.py`](../app/schemas.py):
+`gold.json` is a `Receipt` from [`src/receipt_parser/core/schemas.py`](../src/receipt_parser/core/schemas.py):
 
 ```json
 {
@@ -127,7 +127,7 @@ Accuracy is reported on the 97 labeled test receipts only.
 ## Reproducing and extending
 
 ```bash
-pip install -r requirements.txt
+pip install -e ".[dev,data]"
 
 python scripts/openpdf_gallery.py     # download Openpdf and build a picking gallery (~750 MB, git-ignored)
 python scripts/split_openpdf.py       # import openpdf_selected.csv into tests/ and dev/
@@ -144,7 +144,7 @@ date). Current state: 0 errors. There are 8 warnings, all `date missing`.
 ## Privacy
 
 - EXIF and GPS data are removed when images are imported.
-- The extractor will redact digit runs of 9 or more digits from OCR text (planned for stage 3, `app/redact.py`).
+- The extractor will redact digit runs of 9 or more digits from OCR text (planned for stage 3, `src/receipt_parser/core/redact.py`).
 
 ## Known limitations
 

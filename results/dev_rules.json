@@ -1,0 +1,913 @@
+{
+  "summary": {
+    "receipts": 20,
+    "status_ok": 18,
+    "status_flagged": 2,
+    "status_failed": 0,
+    "store_acc": 1.0,
+    "date_acc": 0.95,
+    "total_acc": 1.0,
+    "item_precision": 0.9705882352941176,
+    "item_recall": 0.9041095890410958,
+    "item_f1": 0.9361702127659575,
+    "name_similarity": 95.27584212321425,
+    "quantity_acc": 1.0,
+    "category_acc": 0.9076923076923077,
+    "field_precision": 0.87,
+    "field_recall": 0.8207547169811321,
+    "field_f1": 0.8446601941747572,
+    "exact_receipts": 0.05,
+    "ok_precision": 1.0,
+    "ocr_ceiling": 0.978494623655914,
+    "confidence_ece": 0.09264705882352944,
+    "review_share": 0.0,
+    "wrong_items_caught_by_review": 0.0,
+    "ocr_p50_s": 3.006029831999996,
+    "ocr_p95_s": 9.837632296999999,
+    "extract_ms_mean": 16.900727700000573
+  },
+  "cases": [
+    {
+      "id": "d001",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 3,
+      "name_sim": [
+        80.76923076923077,
+        70.0,
+        62.295081967213115
+      ],
+      "qty_ok": 3,
+      "cat_ok": 3,
+      "n_products": 3,
+      "kv_tp": 15,
+      "kv_pred": 18,
+      "kv_gold": 18,
+      "in_ocr": 4,
+      "n_amounts": 4,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 8.035986612000002,
+      "extract_ms": 19.33749600000567,
+      "errors": []
+    },
+    {
+      "id": "d002",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 1,
+      "n_gold": 1,
+      "n_match": 1,
+      "name_sim": [
+        94.54545454545455
+      ],
+      "qty_ok": 1,
+      "cat_ok": 1,
+      "n_products": 1,
+      "kv_tp": 7,
+      "kv_pred": 8,
+      "kv_gold": 8,
+      "in_ocr": 2,
+      "n_amounts": 2,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 4.668455451,
+      "extract_ms": 15.267418000007638,
+      "errors": []
+    },
+    {
+      "id": "d003",
+      "status": "ok",
+      "store": true,
+      "date": false,
+      "total": true,
+      "n_pred": 1,
+      "n_gold": 1,
+      "n_match": 1,
+      "name_sim": [
+        90.19607843137256
+      ],
+      "qty_ok": 1,
+      "cat_ok": 1,
+      "n_products": 1,
+      "kv_tp": 6,
+      "kv_pred": 8,
+      "kv_gold": 7,
+      "in_ocr": 2,
+      "n_amounts": 2,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 1.1861465549999934,
+      "extract_ms": 8.033711999999582,
+      "errors": []
+    },
+    {
+      "id": "d004",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 3,
+      "name_sim": [
+        96.2962962962963,
+        90.19607843137256,
+        86.20689655172413
+      ],
+      "qty_ok": 3,
+      "cat_ok": 3,
+      "n_products": 3,
+      "kv_tp": 15,
+      "kv_pred": 18,
+      "kv_gold": 18,
+      "in_ocr": 4,
+      "n_amounts": 4,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 9.226351385999997,
+      "extract_ms": 18.523504000000912,
+      "errors": []
+    },
+    {
+      "id": "d005",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "name_sim": [
+        96.55172413793103,
+        94.73684210526316
+      ],
+      "qty_ok": 2,
+      "cat_ok": 1,
+      "n_products": 1,
+      "kv_tp": 11,
+      "kv_pred": 13,
+      "kv_gold": 13,
+      "in_ocr": 3,
+      "n_amounts": 3,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 3.683173311999994,
+      "extract_ms": 12.162274999994338,
+      "errors": []
+    },
+    {
+      "id": "d006",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 3,
+      "name_sim": [
+        100.0,
+        96.66666666666667,
+        91.22807017543859
+      ],
+      "qty_ok": 3,
+      "cat_ok": 3,
+      "n_products": 3,
+      "kv_tp": 16,
+      "kv_pred": 18,
+      "kv_gold": 18,
+      "in_ocr": 4,
+      "n_amounts": 4,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 3.7886925609999977,
+      "extract_ms": 16.582076999995365,
+      "errors": []
+    },
+    {
+      "id": "d007",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 3,
+      "name_sim": [
+        100.0,
+        93.5483870967742,
+        88.13559322033898
+      ],
+      "qty_ok": 3,
+      "cat_ok": 3,
+      "n_products": 3,
+      "kv_tp": 16,
+      "kv_pred": 18,
+      "kv_gold": 18,
+      "in_ocr": 4,
+      "n_amounts": 4,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 2.420412682999995,
+      "extract_ms": 15.66470299999878,
+      "errors": []
+    },
+    {
+      "id": "d008",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 3,
+      "name_sim": [
+        98.24561403508771,
+        96.66666666666667,
+        95.23809523809523
+      ],
+      "qty_ok": 3,
+      "cat_ok": 2,
+      "n_products": 3,
+      "kv_tp": 14,
+      "kv_pred": 18,
+      "kv_gold": 18,
+      "in_ocr": 4,
+      "n_amounts": 4,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 2.503278481999999,
+      "extract_ms": 16.067655000000514,
+      "errors": []
+    },
+    {
+      "id": "d009",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "name_sim": [
+        100.0,
+        96.66666666666667
+      ],
+      "qty_ok": 2,
+      "cat_ok": 2,
+      "n_products": 2,
+      "kv_tp": 12,
+      "kv_pred": 13,
+      "kv_gold": 13,
+      "in_ocr": 3,
+      "n_amounts": 3,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 2.868548292,
+      "extract_ms": 14.66019400000107,
+      "errors": []
+    },
+    {
+      "id": "d010",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 3,
+      "name_sim": [
+        100.0,
+        100.0,
+        96.66666666666667
+      ],
+      "qty_ok": 3,
+      "cat_ok": 3,
+      "n_products": 3,
+      "kv_tp": 17,
+      "kv_pred": 18,
+      "kv_gold": 18,
+      "in_ocr": 4,
+      "n_amounts": 4,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 2.187394101999999,
+      "extract_ms": 15.619944999997415,
+      "errors": []
+    },
+    {
+      "id": "d011",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 3,
+      "name_sim": [
+        100.0,
+        98.30508474576271,
+        90.19607843137256
+      ],
+      "qty_ok": 3,
+      "cat_ok": 3,
+      "n_products": 3,
+      "kv_tp": 16,
+      "kv_pred": 18,
+      "kv_gold": 18,
+      "in_ocr": 4,
+      "n_amounts": 4,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 3.0400134839999993,
+      "extract_ms": 16.27307699999392,
+      "errors": []
+    },
+    {
+      "id": "d012",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "name_sim": [
+        100.0,
+        98.36065573770492
+      ],
+      "qty_ok": 2,
+      "cat_ok": 2,
+      "n_products": 2,
+      "kv_tp": 12,
+      "kv_pred": 13,
+      "kv_gold": 13,
+      "in_ocr": 3,
+      "n_amounts": 3,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 3.1434504150000038,
+      "extract_ms": 14.238801000004742,
+      "errors": []
+    },
+    {
+      "id": "d013",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 3,
+      "name_sim": [
+        100.0,
+        100.0,
+        95.08196721311475
+      ],
+      "qty_ok": 3,
+      "cat_ok": 3,
+      "n_products": 3,
+      "kv_tp": 17,
+      "kv_pred": 18,
+      "kv_gold": 18,
+      "in_ocr": 4,
+      "n_amounts": 4,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 2.4940603900000013,
+      "extract_ms": 16.53668699999855,
+      "errors": []
+    },
+    {
+      "id": "d014",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 4,
+      "n_gold": 4,
+      "n_match": 4,
+      "name_sim": [
+        100.0,
+        96.7741935483871,
+        96.66666666666667,
+        94.11764705882352
+      ],
+      "qty_ok": 4,
+      "cat_ok": 4,
+      "n_products": 4,
+      "kv_tp": 20,
+      "kv_pred": 23,
+      "kv_gold": 23,
+      "in_ocr": 5,
+      "n_amounts": 5,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 2.6017972279999952,
+      "extract_ms": 17.057477999998127,
+      "errors": []
+    },
+    {
+      "id": "d015",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "name_sim": [
+        100.0,
+        96.66666666666667
+      ],
+      "qty_ok": 2,
+      "cat_ok": 2,
+      "n_products": 2,
+      "kv_tp": 12,
+      "kv_pred": 13,
+      "kv_gold": 13,
+      "in_ocr": 3,
+      "n_amounts": 3,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 2.5307676930000014,
+      "extract_ms": 14.779302000007988,
+      "errors": []
+    },
+    {
+      "id": "d016",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "name_sim": [
+        100.0,
+        98.30508474576271
+      ],
+      "qty_ok": 2,
+      "cat_ok": 2,
+      "n_products": 2,
+      "kv_tp": 12,
+      "kv_pred": 13,
+      "kv_gold": 13,
+      "in_ocr": 3,
+      "n_amounts": 3,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 3.006029831999996,
+      "extract_ms": 14.551453000009928,
+      "errors": []
+    },
+    {
+      "id": "d017",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 5,
+      "n_gold": 5,
+      "n_match": 5,
+      "name_sim": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "qty_ok": 5,
+      "cat_ok": 5,
+      "n_products": 5,
+      "kv_tp": 28,
+      "kv_pred": 28,
+      "kv_gold": 28,
+      "in_ocr": 6,
+      "n_amounts": 6,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": true,
+      "ocr_seconds": 1.692504158999995,
+      "extract_ms": 21.758517000009192,
+      "errors": []
+    },
+    {
+      "id": "d018",
+      "status": "flagged",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 4,
+      "n_gold": 5,
+      "n_match": 4,
+      "name_sim": [
+        100.0,
+        100.0,
+        100.0,
+        61.53846153846154
+      ],
+      "qty_ok": 4,
+      "cat_ok": 3,
+      "n_products": 4,
+      "kv_tp": 21,
+      "kv_pred": 23,
+      "kv_gold": 28,
+      "in_ocr": 6,
+      "n_amounts": 6,
+      "really_right": false,
+      "conf_pairs": [
+        [
+          0.6,
+          true
+        ],
+        [
+          0.6,
+          true
+        ],
+        [
+          0.6,
+          true
+        ],
+        [
+          0.6,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 2.5451787780000075,
+      "extract_ms": 18.77393199998778,
+      "errors": [
+        "sum of items 586 != total 697 (cents)"
+      ]
+    },
+    {
+      "id": "d019",
+      "status": "flagged",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 10,
+      "n_gold": 14,
+      "n_match": 8,
+      "name_sim": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        96.96969696969697,
+        85.71428571428572,
+        80.0
+      ],
+      "qty_ok": 8,
+      "cat_ok": 6,
+      "n_products": 8,
+      "kv_tp": 38,
+      "kv_pred": 53,
+      "kv_gold": 73,
+      "in_ocr": 13,
+      "n_amounts": 15,
+      "really_right": false,
+      "conf_pairs": [
+        [
+          0.6,
+          true
+        ],
+        [
+          0.6,
+          true
+        ],
+        [
+          0.6,
+          true
+        ],
+        [
+          0.6,
+          false
+        ],
+        [
+          0.6,
+          true
+        ],
+        [
+          0.6,
+          true
+        ],
+        [
+          0.6,
+          true
+        ],
+        [
+          0.6,
+          true
+        ],
+        [
+          0.6,
+          false
+        ],
+        [
+          0.6,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 9.837632296999999,
+      "extract_ms": 26.164238999996314,
+      "errors": [
+        "sum of items 2902 != total 3694 (cents)"
+      ]
+    },
+    {
+      "id": "d020",
+      "status": "ok",
+      "store": true,
+      "date": true,
+      "total": true,
+      "n_pred": 9,
+      "n_gold": 9,
+      "n_match": 9,
+      "name_sim": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        96.96969696969697,
+        96.7741935483871,
+        90.9090909090909
+      ],
+      "qty_ok": 9,
+      "cat_ok": 7,
+      "n_products": 9,
+      "kv_tp": 43,
+      "kv_pred": 48,
+      "kv_gold": 48,
+      "in_ocr": 10,
+      "n_amounts": 10,
+      "really_right": true,
+      "conf_pairs": [
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ],
+        [
+          0.95,
+          true
+        ]
+      ],
+      "exact": false,
+      "ocr_seconds": 9.503995382999989,
+      "extract_ms": 25.96208900000363,
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "receipt-parser"
+version = "0.2.0"
+description = "Schema-constrained extraction of German supermarket receipts"
+requires-python = ">=3.10"
+# The one dependency list of the project (no requirements*.txt).
+dependencies = [
+    "pydantic>=2.7,<3",
+    "tzdata",                    # time zone data for zoneinfo on Windows
+    "fastapi>=0.110",
+    "uvicorn[standard]",
+    "python-multipart",
+    "pytesseract",
+    "opencv-python-headless",
+    "pillow",
+    "pillow-heif",               # read iPhone HEIC photos
+    "rapidfuzz",
+    "numpy",
+    "torch",                     # BiLSTM-CRF (Docker installs the CPU build)
+    "httpx",                     # LLM extractor talks to Ollama over HTTP
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "jsonschema"]          # tests
+data = ["huggingface_hub", "pymupdf"]      # dataset tools in scripts/
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"receipt_parser.api" = ["swagger_ui/*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
