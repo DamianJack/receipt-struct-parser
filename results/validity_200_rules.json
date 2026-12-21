@@ -1,0 +1,1822 @@
+{
+  "summary": {
+    "extractor": "rules",
+    "inputs": 200,
+    "valid": 200,
+    "invalid": 0,
+    "inputs_per_group": {
+      "real": 117,
+      "augmented": 60,
+      "text": 15,
+      "edge": 8
+    },
+    "status": {
+      "ok": 96,
+      "flagged": 95,
+      "failed": 9
+    },
+    "seconds_total": 1479.9
+  },
+  "inputs": [
+    {
+      "id": "in001",
+      "group": "real",
+      "note": "tests/r001",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 2.52
+    },
+    {
+      "id": "in002",
+      "group": "real",
+      "note": "tests/r002",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 8.89
+    },
+    {
+      "id": "in003",
+      "group": "real",
+      "note": "tests/r003",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 2.65
+    },
+    {
+      "id": "in004",
+      "group": "real",
+      "note": "tests/r004",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 6.2
+    },
+    {
+      "id": "in005",
+      "group": "real",
+      "note": "tests/r005",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 6.25
+    },
+    {
+      "id": "in006",
+      "group": "real",
+      "note": "tests/r006",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 6.63
+    },
+    {
+      "id": "in007",
+      "group": "real",
+      "note": "tests/r007",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 4.48
+    },
+    {
+      "id": "in008",
+      "group": "real",
+      "note": "tests/r008",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 4.25
+    },
+    {
+      "id": "in009",
+      "group": "real",
+      "note": "tests/r009",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.39
+    },
+    {
+      "id": "in010",
+      "group": "real",
+      "note": "tests/r010",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.12
+    },
+    {
+      "id": "in011",
+      "group": "real",
+      "note": "tests/r011",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 4.66
+    },
+    {
+      "id": "in012",
+      "group": "real",
+      "note": "tests/r012",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 4.72
+    },
+    {
+      "id": "in013",
+      "group": "real",
+      "note": "tests/r013",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 12.13
+    },
+    {
+      "id": "in014",
+      "group": "real",
+      "note": "tests/r014",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 12.49
+    },
+    {
+      "id": "in015",
+      "group": "real",
+      "note": "tests/r015",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.68
+    },
+    {
+      "id": "in016",
+      "group": "real",
+      "note": "tests/r016",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 7.72
+    },
+    {
+      "id": "in017",
+      "group": "real",
+      "note": "tests/r017",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 3.5
+    },
+    {
+      "id": "in018",
+      "group": "real",
+      "note": "tests/r018",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.19
+    },
+    {
+      "id": "in019",
+      "group": "real",
+      "note": "tests/r019",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 7.3
+    },
+    {
+      "id": "in020",
+      "group": "real",
+      "note": "tests/r020",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 7.5
+    },
+    {
+      "id": "in021",
+      "group": "real",
+      "note": "tests/r021",
+      "valid": true,
+      "status": "failed",
+      "problems": [],
+      "seconds": 8.25
+    },
+    {
+      "id": "in022",
+      "group": "real",
+      "note": "tests/r022",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 8.41
+    },
+    {
+      "id": "in023",
+      "group": "real",
+      "note": "tests/r023",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 9.94
+    },
+    {
+      "id": "in024",
+      "group": "real",
+      "note": "tests/r024",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 9.9
+    },
+    {
+      "id": "in025",
+      "group": "real",
+      "note": "tests/r025",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 6.85
+    },
+    {
+      "id": "in026",
+      "group": "real",
+      "note": "tests/r026",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.29
+    },
+    {
+      "id": "in027",
+      "group": "real",
+      "note": "tests/r027",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.14
+    },
+    {
+      "id": "in028",
+      "group": "real",
+      "note": "tests/r028",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.25
+    },
+    {
+      "id": "in029",
+      "group": "real",
+      "note": "tests/r029",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 6.78
+    },
+    {
+      "id": "in030",
+      "group": "real",
+      "note": "tests/r030",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 6.38
+    },
+    {
+      "id": "in031",
+      "group": "real",
+      "note": "tests/r031",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 4.07
+    },
+    {
+      "id": "in032",
+      "group": "real",
+      "note": "tests/r032",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 4.41
+    },
+    {
+      "id": "in033",
+      "group": "real",
+      "note": "tests/r033",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 6.53
+    },
+    {
+      "id": "in034",
+      "group": "real",
+      "note": "tests/r034",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 12.34
+    },
+    {
+      "id": "in035",
+      "group": "real",
+      "note": "tests/r035",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 17.61
+    },
+    {
+      "id": "in036",
+      "group": "real",
+      "note": "tests/r036",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 11.85
+    },
+    {
+      "id": "in037",
+      "group": "real",
+      "note": "tests/r037",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 5.03
+    },
+    {
+      "id": "in038",
+      "group": "real",
+      "note": "tests/r038",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.02
+    },
+    {
+      "id": "in039",
+      "group": "real",
+      "note": "tests/r039",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.25
+    },
+    {
+      "id": "in040",
+      "group": "real",
+      "note": "tests/r040",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.19
+    },
+    {
+      "id": "in041",
+      "group": "real",
+      "note": "tests/r041",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 5.31
+    },
+    {
+      "id": "in042",
+      "group": "real",
+      "note": "tests/r042",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 6.71
+    },
+    {
+      "id": "in043",
+      "group": "real",
+      "note": "tests/r043",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 7.87
+    },
+    {
+      "id": "in044",
+      "group": "real",
+      "note": "tests/r044",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 7.5
+    },
+    {
+      "id": "in045",
+      "group": "real",
+      "note": "tests/r045",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 7.59
+    },
+    {
+      "id": "in046",
+      "group": "real",
+      "note": "tests/r046",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 8.31
+    },
+    {
+      "id": "in047",
+      "group": "real",
+      "note": "tests/r047",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 9.7
+    },
+    {
+      "id": "in048",
+      "group": "real",
+      "note": "tests/r049",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 10.13
+    },
+    {
+      "id": "in049",
+      "group": "real",
+      "note": "tests/r050",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 14.45
+    },
+    {
+      "id": "in050",
+      "group": "real",
+      "note": "tests/r051",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 19.84
+    },
+    {
+      "id": "in051",
+      "group": "real",
+      "note": "tests/r052",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 19.32
+    },
+    {
+      "id": "in052",
+      "group": "real",
+      "note": "tests/r053",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 18.72
+    },
+    {
+      "id": "in053",
+      "group": "real",
+      "note": "tests/r054",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 19.35
+    },
+    {
+      "id": "in054",
+      "group": "real",
+      "note": "tests/r055",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 19.91
+    },
+    {
+      "id": "in055",
+      "group": "real",
+      "note": "tests/r056",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 19.09
+    },
+    {
+      "id": "in056",
+      "group": "real",
+      "note": "tests/r057",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 18.32
+    },
+    {
+      "id": "in057",
+      "group": "real",
+      "note": "tests/r058",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 19.78
+    },
+    {
+      "id": "in058",
+      "group": "real",
+      "note": "tests/r059",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 20.73
+    },
+    {
+      "id": "in059",
+      "group": "real",
+      "note": "tests/r060",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 19.04
+    },
+    {
+      "id": "in060",
+      "group": "real",
+      "note": "tests/r061",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 11.2
+    },
+    {
+      "id": "in061",
+      "group": "real",
+      "note": "tests/r062",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 4.72
+    },
+    {
+      "id": "in062",
+      "group": "real",
+      "note": "tests/r063",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 5.73
+    },
+    {
+      "id": "in063",
+      "group": "real",
+      "note": "tests/r064",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 7.81
+    },
+    {
+      "id": "in064",
+      "group": "real",
+      "note": "tests/r065",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 13.57
+    },
+    {
+      "id": "in065",
+      "group": "real",
+      "note": "tests/r066",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 18.64
+    },
+    {
+      "id": "in066",
+      "group": "real",
+      "note": "tests/r067",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 16.74
+    },
+    {
+      "id": "in067",
+      "group": "real",
+      "note": "tests/r068",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 16.42
+    },
+    {
+      "id": "in068",
+      "group": "real",
+      "note": "tests/r069",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 12.14
+    },
+    {
+      "id": "in069",
+      "group": "real",
+      "note": "tests/r070",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 10.21
+    },
+    {
+      "id": "in070",
+      "group": "real",
+      "note": "tests/r071",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 12.27
+    },
+    {
+      "id": "in071",
+      "group": "real",
+      "note": "tests/r072",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 10.83
+    },
+    {
+      "id": "in072",
+      "group": "real",
+      "note": "tests/r073",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 10.29
+    },
+    {
+      "id": "in073",
+      "group": "real",
+      "note": "tests/r074",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 9.9
+    },
+    {
+      "id": "in074",
+      "group": "real",
+      "note": "tests/r075",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 9.29
+    },
+    {
+      "id": "in075",
+      "group": "real",
+      "note": "tests/r076",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 7.33
+    },
+    {
+      "id": "in076",
+      "group": "real",
+      "note": "tests/r077",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 14.61
+    },
+    {
+      "id": "in077",
+      "group": "real",
+      "note": "tests/r078",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 21.69
+    },
+    {
+      "id": "in078",
+      "group": "real",
+      "note": "tests/r079",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 12.21
+    },
+    {
+      "id": "in079",
+      "group": "real",
+      "note": "tests/r080",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 3.65
+    },
+    {
+      "id": "in080",
+      "group": "real",
+      "note": "tests/r081",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 3.86
+    },
+    {
+      "id": "in081",
+      "group": "real",
+      "note": "tests/r082",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 4.2
+    },
+    {
+      "id": "in082",
+      "group": "real",
+      "note": "tests/r083",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 3.87
+    },
+    {
+      "id": "in083",
+      "group": "real",
+      "note": "tests/r084",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 3.11
+    },
+    {
+      "id": "in084",
+      "group": "real",
+      "note": "tests/r085",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 3.4
+    },
+    {
+      "id": "in085",
+      "group": "real",
+      "note": "tests/r086",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 4.12
+    },
+    {
+      "id": "in086",
+      "group": "real",
+      "note": "tests/r087",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 4.3
+    },
+    {
+      "id": "in087",
+      "group": "real",
+      "note": "tests/r088",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 4.19
+    },
+    {
+      "id": "in088",
+      "group": "real",
+      "note": "tests/r089",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 3.62
+    },
+    {
+      "id": "in089",
+      "group": "real",
+      "note": "tests/r090",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 2.87
+    },
+    {
+      "id": "in090",
+      "group": "real",
+      "note": "tests/r091",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 2.91
+    },
+    {
+      "id": "in091",
+      "group": "real",
+      "note": "tests/r092",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 2.62
+    },
+    {
+      "id": "in092",
+      "group": "real",
+      "note": "tests/r095",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 2.6
+    },
+    {
+      "id": "in093",
+      "group": "real",
+      "note": "tests/r096",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 3.35
+    },
+    {
+      "id": "in094",
+      "group": "real",
+      "note": "tests/r097",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 2.72
+    },
+    {
+      "id": "in095",
+      "group": "real",
+      "note": "tests/r098",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 1.91
+    },
+    {
+      "id": "in096",
+      "group": "real",
+      "note": "tests/r099",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 2.33
+    },
+    {
+      "id": "in097",
+      "group": "real",
+      "note": "tests/r100",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 2.81
+    },
+    {
+      "id": "in098",
+      "group": "real",
+      "note": "dev/d001",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 9.32
+    },
+    {
+      "id": "in099",
+      "group": "real",
+      "note": "dev/d002",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 12.2
+    },
+    {
+      "id": "in100",
+      "group": "real",
+      "note": "dev/d003",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.39
+    },
+    {
+      "id": "in101",
+      "group": "real",
+      "note": "dev/d004",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 10.24
+    },
+    {
+      "id": "in102",
+      "group": "real",
+      "note": "dev/d005",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 12.76
+    },
+    {
+      "id": "in103",
+      "group": "real",
+      "note": "dev/d006",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 7.41
+    },
+    {
+      "id": "in104",
+      "group": "real",
+      "note": "dev/d007",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 6.25
+    },
+    {
+      "id": "in105",
+      "group": "real",
+      "note": "dev/d008",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 4.94
+    },
+    {
+      "id": "in106",
+      "group": "real",
+      "note": "dev/d009",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.29
+    },
+    {
+      "id": "in107",
+      "group": "real",
+      "note": "dev/d010",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.07
+    },
+    {
+      "id": "in108",
+      "group": "real",
+      "note": "dev/d011",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.27
+    },
+    {
+      "id": "in109",
+      "group": "real",
+      "note": "dev/d012",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 6.04
+    },
+    {
+      "id": "in110",
+      "group": "real",
+      "note": "dev/d013",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.48
+    },
+    {
+      "id": "in111",
+      "group": "real",
+      "note": "dev/d014",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.03
+    },
+    {
+      "id": "in112",
+      "group": "real",
+      "note": "dev/d015",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.14
+    },
+    {
+      "id": "in113",
+      "group": "real",
+      "note": "dev/d016",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.63
+    },
+    {
+      "id": "in114",
+      "group": "real",
+      "note": "dev/d017",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 4.71
+    },
+    {
+      "id": "in115",
+      "group": "real",
+      "note": "dev/d018",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 4.33
+    },
+    {
+      "id": "in116",
+      "group": "real",
+      "note": "dev/d019",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 12.55
+    },
+    {
+      "id": "in117",
+      "group": "real",
+      "note": "dev/d020",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 19.61
+    },
+    {
+      "id": "in118",
+      "group": "augmented",
+      "note": "rotate of tests/r006",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 12.77
+    },
+    {
+      "id": "in119",
+      "group": "augmented",
+      "note": "blur of dev/d019",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 13.6
+    },
+    {
+      "id": "in120",
+      "group": "augmented",
+      "note": "low_res of tests/r027",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 13.21
+    },
+    {
+      "id": "in121",
+      "group": "augmented",
+      "note": "dark of tests/r098",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 3.57
+    },
+    {
+      "id": "in122",
+      "group": "augmented",
+      "note": "crop of tests/r092",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 1.67
+    },
+    {
+      "id": "in123",
+      "group": "augmented",
+      "note": "jpeg of tests/r004",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 3.28
+    },
+    {
+      "id": "in124",
+      "group": "augmented",
+      "note": "rotate of tests/r019",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 5.66
+    },
+    {
+      "id": "in125",
+      "group": "augmented",
+      "note": "blur of tests/r081",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 4.55
+    },
+    {
+      "id": "in126",
+      "group": "augmented",
+      "note": "low_res of dev/d006",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 5.18
+    },
+    {
+      "id": "in127",
+      "group": "augmented",
+      "note": "dark of tests/r035",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 14.34
+    },
+    {
+      "id": "in128",
+      "group": "augmented",
+      "note": "crop of tests/r002",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 14.38
+    },
+    {
+      "id": "in129",
+      "group": "augmented",
+      "note": "jpeg of tests/r090",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 5.05
+    },
+    {
+      "id": "in130",
+      "group": "augmented",
+      "note": "rotate of tests/r058",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 9.78
+    },
+    {
+      "id": "in131",
+      "group": "augmented",
+      "note": "blur of dev/d016",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 10.93
+    },
+    {
+      "id": "in132",
+      "group": "augmented",
+      "note": "low_res of tests/r022",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 6.7
+    },
+    {
+      "id": "in133",
+      "group": "augmented",
+      "note": "dark of tests/r095",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 5.15
+    },
+    {
+      "id": "in134",
+      "group": "augmented",
+      "note": "crop of tests/r003",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 3.18
+    },
+    {
+      "id": "in135",
+      "group": "augmented",
+      "note": "jpeg of dev/d008",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.23
+    },
+    {
+      "id": "in136",
+      "group": "augmented",
+      "note": "rotate of tests/r036",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 6.43
+    },
+    {
+      "id": "in137",
+      "group": "augmented",
+      "note": "blur of dev/d003",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 4.91
+    },
+    {
+      "id": "in138",
+      "group": "augmented",
+      "note": "low_res of tests/r060",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 10.57
+    },
+    {
+      "id": "in139",
+      "group": "augmented",
+      "note": "dark of tests/r030",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 11.69
+    },
+    {
+      "id": "in140",
+      "group": "augmented",
+      "note": "crop of tests/r025",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 4.94
+    },
+    {
+      "id": "in141",
+      "group": "augmented",
+      "note": "jpeg of tests/r084",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 3.75
+    },
+    {
+      "id": "in142",
+      "group": "augmented",
+      "note": "rotate of tests/r016",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 2.78
+    },
+    {
+      "id": "in143",
+      "group": "augmented",
+      "note": "blur of tests/r039",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 4.54
+    },
+    {
+      "id": "in144",
+      "group": "augmented",
+      "note": "low_res of dev/d007",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 5.83
+    },
+    {
+      "id": "in145",
+      "group": "augmented",
+      "note": "dark of tests/r091",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 4.56
+    },
+    {
+      "id": "in146",
+      "group": "augmented",
+      "note": "crop of tests/r051",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 10.75
+    },
+    {
+      "id": "in147",
+      "group": "augmented",
+      "note": "jpeg of tests/r045",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 13.32
+    },
+    {
+      "id": "in148",
+      "group": "augmented",
+      "note": "rotate of tests/r085",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 6.14
+    },
+    {
+      "id": "in149",
+      "group": "augmented",
+      "note": "blur of tests/r013",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 18.41
+    },
+    {
+      "id": "in150",
+      "group": "augmented",
+      "note": "low_res of tests/r061",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 2.57
+    },
+    {
+      "id": "in151",
+      "group": "augmented",
+      "note": "dark of tests/r057",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 24.09
+    },
+    {
+      "id": "in152",
+      "group": "augmented",
+      "note": "crop of tests/r099",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 11.39
+    },
+    {
+      "id": "in153",
+      "group": "augmented",
+      "note": "jpeg of tests/r064",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 7.14
+    },
+    {
+      "id": "in154",
+      "group": "augmented",
+      "note": "rotate of tests/r038",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 8.56
+    },
+    {
+      "id": "in155",
+      "group": "augmented",
+      "note": "blur of tests/r096",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 4.48
+    },
+    {
+      "id": "in156",
+      "group": "augmented",
+      "note": "low_res of tests/r018",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 6.31
+    },
+    {
+      "id": "in157",
+      "group": "augmented",
+      "note": "dark of tests/r017",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 9.01
+    },
+    {
+      "id": "in158",
+      "group": "augmented",
+      "note": "crop of tests/r063",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 7.48
+    },
+    {
+      "id": "in159",
+      "group": "augmented",
+      "note": "jpeg of tests/r083",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 4.65
+    },
+    {
+      "id": "in160",
+      "group": "augmented",
+      "note": "rotate of tests/r021",
+      "valid": true,
+      "status": "failed",
+      "problems": [],
+      "seconds": 5.47
+    },
+    {
+      "id": "in161",
+      "group": "augmented",
+      "note": "blur of dev/d017",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 5.36
+    },
+    {
+      "id": "in162",
+      "group": "augmented",
+      "note": "low_res of dev/d009",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 4.76
+    },
+    {
+      "id": "in163",
+      "group": "augmented",
+      "note": "dark of tests/r077",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 15.06
+    },
+    {
+      "id": "in164",
+      "group": "augmented",
+      "note": "crop of tests/r015",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 14.38
+    },
+    {
+      "id": "in165",
+      "group": "augmented",
+      "note": "jpeg of tests/r029",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 6.32
+    },
+    {
+      "id": "in166",
+      "group": "augmented",
+      "note": "rotate of tests/r042",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 6.86
+    },
+    {
+      "id": "in167",
+      "group": "augmented",
+      "note": "blur of dev/d013",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.29
+    },
+    {
+      "id": "in168",
+      "group": "augmented",
+      "note": "low_res of dev/d014",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 4.72
+    },
+    {
+      "id": "in169",
+      "group": "augmented",
+      "note": "dark of tests/r031",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 4.42
+    },
+    {
+      "id": "in170",
+      "group": "augmented",
+      "note": "crop of dev/d020",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 8.98
+    },
+    {
+      "id": "in171",
+      "group": "augmented",
+      "note": "jpeg of tests/r046",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 11.76
+    },
+    {
+      "id": "in172",
+      "group": "augmented",
+      "note": "rotate of tests/r052",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 13.43
+    },
+    {
+      "id": "in173",
+      "group": "augmented",
+      "note": "blur of tests/r011",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 11.17
+    },
+    {
+      "id": "in174",
+      "group": "augmented",
+      "note": "low_res of tests/r067",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 10.16
+    },
+    {
+      "id": "in175",
+      "group": "augmented",
+      "note": "dark of tests/r097",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 8.59
+    },
+    {
+      "id": "in176",
+      "group": "augmented",
+      "note": "crop of tests/r082",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 2.3
+    },
+    {
+      "id": "in177",
+      "group": "augmented",
+      "note": "jpeg of tests/r044",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 5.34
+    },
+    {
+      "id": "in178",
+      "group": "text",
+      "note": "synthetic dm receipt",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 3.81
+    },
+    {
+      "id": "in179",
+      "group": "text",
+      "note": "synthetic Penny receipt",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 0.03
+    },
+    {
+      "id": "in180",
+      "group": "text",
+      "note": "synthetic Penny receipt",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 0.04
+    },
+    {
+      "id": "in181",
+      "group": "text",
+      "note": "synthetic Penny receipt",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 0.04
+    },
+    {
+      "id": "in182",
+      "group": "text",
+      "note": "synthetic Penny receipt",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 0.04
+    },
+    {
+      "id": "in183",
+      "group": "text",
+      "note": "synthetic HIT receipt",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 0.02
+    },
+    {
+      "id": "in184",
+      "group": "text",
+      "note": "synthetic Aldi receipt",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 0.03
+    },
+    {
+      "id": "in185",
+      "group": "text",
+      "note": "synthetic dm receipt",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 0.04
+    },
+    {
+      "id": "in186",
+      "group": "text",
+      "note": "synthetic Lidl receipt",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 0.03
+    },
+    {
+      "id": "in187",
+      "group": "text",
+      "note": "synthetic REWE receipt",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 0.04
+    },
+    {
+      "id": "in188",
+      "group": "text",
+      "note": "synthetic Edeka receipt",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 0.02
+    },
+    {
+      "id": "in189",
+      "group": "text",
+      "note": "synthetic HIT receipt",
+      "valid": true,
+      "status": "ok",
+      "problems": [],
+      "seconds": 0.02
+    },
+    {
+      "id": "in190",
+      "group": "text",
+      "note": "synthetic Edeka receipt",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 0.03
+    },
+    {
+      "id": "in191",
+      "group": "text",
+      "note": "synthetic Rossmann receipt",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 0.05
+    },
+    {
+      "id": "in192",
+      "group": "text",
+      "note": "synthetic REWE receipt",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 0.02
+    },
+    {
+      "id": "in193",
+      "group": "edge",
+      "note": "whitespace only",
+      "valid": true,
+      "status": "failed",
+      "problems": [],
+      "seconds": 0.02
+    },
+    {
+      "id": "in194",
+      "group": "edge",
+      "note": "gibberish",
+      "valid": true,
+      "status": "failed",
+      "problems": [],
+      "seconds": 0.01
+    },
+    {
+      "id": "in195",
+      "group": "edge",
+      "note": "not a receipt (e-mail)",
+      "valid": true,
+      "status": "failed",
+      "problems": [],
+      "seconds": 0.01
+    },
+    {
+      "id": "in196",
+      "group": "edge",
+      "note": "very long text (3000 lines)",
+      "valid": true,
+      "status": "flagged",
+      "problems": [],
+      "seconds": 2.34
+    },
+    {
+      "id": "in197",
+      "group": "edge",
+      "note": "blank white image",
+      "valid": true,
+      "status": "failed",
+      "problems": [],
+      "seconds": 2.84
+    },
+    {
+      "id": "in198",
+      "group": "edge",
+      "note": "random noise image",
+      "valid": true,
+      "status": "failed",
+      "problems": [],
+      "seconds": 4.31
+    },
+    {
+      "id": "in199",
+      "group": "edge",
+      "note": "10x10 image",
+      "valid": true,
+      "status": "failed",
+      "problems": [],
+      "seconds": 0.35
+    },
+    {
+      "id": "in200",
+      "group": "edge",
+      "note": "corrupted file",
+      "valid": true,
+      "status": "failed",
+      "problems": [],
+      "seconds": 3.7
+    }
+  ]
+}

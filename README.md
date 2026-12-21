@@ -34,7 +34,7 @@ src/receipt_parser/
 └── paths.py          project folders in one place
 models/               trained weights (bilstm_crf.pt)
 results/              evaluation results (JSON per split/extractor), RESULTS.md, Word summary
-data/                 dev (20) and test (97) receipts, schema.json, data README
+data/                 dev (20) and test (97) receipts, inputs_200/ (validity check), schema.json, data README
 scripts/              dataset tools: import, split, labeling tool, check_gold, schema export
 tests/                unit and API tests
 docs/                 ANNOTATION.md (labeling rules)
@@ -107,5 +107,15 @@ python -m receipt_parser.evaluation.run --split test --extractor rules   # final
 Metrics: item P/R/F1, field F1 (CORD/SROIE-style key-value), store/date/total accuracy,
 category accuracy, exact receipts, ok precision, OCR ceiling, calibration (ECE), latency.
 Definitions in `src/receipt_parser/evaluation/metrics.py`.
+
+**Zero invalid outputs on 200 inputs** (the brief's must-show): `data/inputs_200/` holds 200 inputs
+(117 real photos, 60 augmented photos, 15 typed receipt texts, 8 edge cases such as a corrupted file
+or a non-receipt text). Each one goes through `POST /extract` and is checked against the response schema:
+
+```bash
+python scripts/build_inputs_200.py                                  # rebuild the set (fixed seed)
+python -m receipt_parser.evaluation.validity --extractor rules      # -> results/validity_200_rules.json
+python -m receipt_parser.evaluation.validity --extractor bilstm_crf
+```
 
 Results: [results/RESULTS.md](results/RESULTS.md) (also as a Word file for the presentation in `results/`).
